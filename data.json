@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T05:08:38.771964Z",
+  "updated_at": "2026-11-29T04:08:04.503649Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,14 +59,21 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1185,
+    "total_commits": 1181,
     "total_prs": 11,
     "total_issues": 6,
     "active_days": 67
   },
   "daily": {
-    "2026-11-28": {
+    "2026-11-29": {
       "commits": 12,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
+    "2026-11-28": {
+      "commits": 17,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -192,14 +199,14 @@
       "issues_closed": 0
     },
     "2026-11-10": {
-      "commits": 34,
+      "commits": 33,
       "prs_opened": 1,
       "prs_merged": 1,
       "issues_opened": 0,
       "issues_closed": 0
     },
     "2026-11-09": {
-      "commits": 57,
+      "commits": 55,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -220,7 +227,7 @@
       "issues_closed": 0
     },
     "2026-11-04": {
-      "commits": 47,
+      "commits": 33,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -499,15 +506,8 @@
       "issues_opened": 1,
       "issues_closed": 0
     },
-    "2026-08-31": {
-      "commits": 1,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
     "2026-08-30": {
-      "commits": 3,
+      "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 1,
@@ -536,31 +536,17 @@
     }
   },
   "overtime": {
-    "total_commits": 1185,
-    "overtime_commits": 719,
-    "regular_commits": 466,
-    "overtime_rate": 60.7,
-    "weekend_commits": 227,
-    "late_night_commits": 413,
-    "total_hours": 720.0,
+    "total_commits": 1181,
+    "overtime_commits": 732,
+    "regular_commits": 449,
+    "overtime_rate": 62.0,
+    "weekend_commits": 241,
+    "late_night_commits": 411,
+    "total_hours": 740.1,
     "regular_hours": 306.9,
-    "overtime_hours": 413.1,
-    "overtime_hour_rate": 57.4,
+    "overtime_hours": 433.2,
+    "overtime_hour_rate": 58.5,
     "daily_hours": {
-      "2026-08-30": {
-        "regular_hours": 0,
-        "overtime_hours": 1.0,
-        "total_hours": 1.0,
-        "is_weekend": true,
-        "commits": 3
-      },
-      "2026-08-31": {
-        "regular_hours": 0.0,
-        "overtime_hours": 0.5,
-        "total_hours": 0.5,
-        "is_weekend": false,
-        "commits": 1
-      },
       "2026-09-07": {
         "regular_hours": 5.3,
         "overtime_hours": 5.5,
@@ -846,7 +832,7 @@
         "overtime_hours": 5.5,
         "total_hours": 13.4,
         "is_weekend": false,
-        "commits": 33
+        "commits": 19
       },
       "2026-11-05": {
         "regular_hours": 9,
@@ -867,14 +853,14 @@
         "overtime_hours": 2.0,
         "total_hours": 6.2,
         "is_weekend": false,
-        "commits": 57
+        "commits": 55
       },
       "2026-11-10": {
         "regular_hours": 6.1,
-        "overtime_hours": 1.9,
-        "total_hours": 8.0,
+        "overtime_hours": 1.6,
+        "total_hours": 7.7,
         "is_weekend": false,
-        "commits": 33
+        "commits": 32
       },
       "2026-11-11": {
         "regular_hours": 9,
@@ -997,15 +983,20 @@
       },
       "2026-11-28": {
         "regular_hours": 0,
-        "overtime_hours": 10.9,
-        "total_hours": 10.9,
+        "overtime_hours": 20.1,
+        "total_hours": 20.1,
+        "is_weekend": true,
+        "commits": 17
+      },
+      "2026-11-29": {
+        "regular_hours": 0,
+        "overtime_hours": 12.7,
+        "total_hours": 12.7,
         "is_weekend": true,
         "commits": 15
       }
     },
     "overtime_by_date": {
-      "2026-08-30": 1.0,
-      "2026-08-31": 0.5,
       "2026-09-07": 5.5,
       "2026-09-08": 5.7,
       "2026-09-09": 12.2,
@@ -1045,7 +1036,7 @@
       "2026-11-04": 5.5,
       "2026-11-05": 10.9,
       "2026-11-09": 2.0,
-      "2026-11-10": 1.9,
+      "2026-11-10": 1.6,
       "2026-11-11": 4.3,
       "2026-11-12": 2.3,
       "2026-11-13": 0.4,
@@ -1062,10 +1053,11 @@
       "2026-11-25": 2.0,
       "2026-11-26": 5.1,
       "2026-11-27": 7.7,
-      "2026-11-28": 10.9
+      "2026-11-28": 20.1,
+      "2026-11-29": 12.7
     },
     "overtime_by_hour": [
-      74,
+      77,
       70,
       38,
       21,
@@ -1076,18 +1068,18 @@
       19,
       5,
       6,
-      7,
-      12,
-      1,
+      10,
+      19,
+      3,
       0,
       12,
       2,
       16,
-      122,
-      93,
+      121,
+      91,
       40,
       56,
-      30,
+      31,
       72
     ],
     "work_hours": {
@@ -1096,6 +1088,142 @@
     }
   },
   "commits": [
+    {
+      "sha": "6ba04c7",
+      "message": "docs(설계툴): 인수인계 §27 — 배식·운반·카페·홀 3D 모양 변형 배포(dj23w58sq), 3dkpl 그림 대조 네 묶음 끝, 아직 상자인 주방 장비와 그대로 둔 것",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T04:05:16Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/6ba04c74a0846c2f1336d734be73e6ef9e70b171",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "2b08f79",
+      "message": "feat(설계툴): 배식·운반·카페·홀 장비 3D 모양을 제품군별로 나눔 — 자율배식대(막힌 몸통·양쪽형·학교용 문), 식기 회수차(통 수레), 수저·식판 배분대(선반 수레), 다",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T04:02:54Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/2b08f79c674e0848d7f493e6a618834da2b14b1c",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "575b795",
+      "message": "docs(설계툴): 인수인계 §26 — 설비 작업 레이어 배포(boujpl3md), 거른 도면을 저장 쪽에 넘기지 않는 약속, 모순을 남기지 않는 규칙, 눌러 보지 못한 것",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T03:40:00Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/575b795c850d87ef0d7574b0908121cde5c08080",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "ab9835c",
+      "message": "feat(설계툴): 설비 묶음 — 3D·도면 이미지는 보이는 묶음만, 견적 PDF 배관 물량·설비 조건 요약은 묶음을 꺼도 항상 전부",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T03:37:29Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/ab9835c4c5a5c01d93315385d23bc2c2b91e664f",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "4fafb24",
+      "message": "feat(설계툴): 설비 작업 레이어 — 레이어 메뉴에서 묶음별 켜고 끄기, 「작업」 묶음을 고르면 그 묶음만 진하게 보이고 편집(나머지는 흐리게·눌리지 않음·도구도 그 묶음 것만",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T03:37:29Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/4fafb24d09ff1e3e7049ab936e36a55372510333",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "be752df",
+      "message": "feat(설계툴): 설비 묶음 규칙 — 전기·수도·가스·배기·바닥·턱 5묶음, 묶음으로 거른 읽기 전용 도면(그리기·집기·3D·도면 이미지 전용)",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T03:37:29Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/be752df1aba45f7daa79b6981fdc04f0f905ac3f",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "5b80cb2",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T03:31:47Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/5b80cb27221133f61c993e3bfbbfabbf0c02c4fa",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "03453e7",
+      "message": "docs(설계툴): 인수인계 §25 — 세척·소독 장비 3D 모양 제품군별 변형 배포(anbtvhy2j), 이름 낱말이 폭 규칙보다 먼저, 그대로 둔 것, 이어지는 일(설비 작업 ",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T03:14:53Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/03453e7d87eb89838d9ec89c9daddc3042f79e19",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "6501c6c",
+      "message": "feat(설계툴): 세척·소독 장비 3D 모양을 제품군별로 나눔 — 컨베이어·플라이트 세척기(양끝 테이블 + 터널), 초음파·애벌 세척기(열린 물통), 양치대(물받이 + 수전 줄 ",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T03:11:50Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/6501c6c1f30181dd9b6ef885f9b440682777d924",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "119c3ce",
+      "message": "docs(설계툴): 인수인계 §24 — 조리 장비 3D 모양 제품군별 변형 배포(j6y9gcw3i), 높이 약속·변형 순서·화구 줄 수 한 곳 계산, 그대로 둔 것",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T02:39:16Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/119c3ceb6fbff592f910d2d80b82d415bfd2eb1d",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "d45b496",
+      "message": "feat(설계툴): 2D 심볼 — 다열렌지 화구 줄 수, 줄 수 계산을 3D 와 한 곳(model/burner-rows.ts)에서",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T02:36:57Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/d45b4969264f27e95eff203866131477c722fad9",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "bbf61a3",
+      "message": "feat(설계툴): 조리 장비 3D 모양을 제품군별로 나눔 — 렌지 틀형(다리·하부 선반·뒷벽)·다열·중화·낮은·탁상·인덕션·면렌지·단독 버너, 국솥 회전식·교반기, 취반기 문 캐",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T02:36:57Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/bbf61a33eba5187cb814fa05fd9ac6ac401c1c6b",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "be3eb99",
+      "message": "docs(설계툴): 인수인계 §23 — 냉장·냉동 3D 모양 제품군별 변형 배포(d7pshd68s), 그림 대조하는 법, 근거가 약한 규칙, 나머지 묶음(조리·세척·배식)은 남은 ",
+      "author": "junyoungjang976",
+      "date": "2026-11-28T15:27:35Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/be3eb995f3eab7765ea3011f169222c58d603b63",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "975d9bf",
+      "message": "feat(설계툴): 2D 심볼 — 테이블 냉장고 옆 기계실 경계선, 문 없는 뚜껑식·육수냉장고는 뚜껑으로(3D 와 같게)",
+      "author": "junyoungjang976",
+      "date": "2026-11-28T15:24:53Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/975d9bf74771d676a8469d77ee4f45272ac48a91",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "e061cb6",
+      "message": "feat(설계툴): 냉장·냉동 3D 모양을 제품군별로 나눔 — 세움형 2단 문·기계실·유리문, 테이블형 옆 기계실·반찬 밧드 구멍·토핑 레일·육수 뚜껑·뚜껑식, 쇼케이스 세움 유리",
+      "author": "junyoungjang976",
+      "date": "2026-11-28T15:24:53Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/e061cb6fbd280b15249115a5e8d4090acc2e93a9",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "074ea36",
+      "message": "fix: 가는 줄무늬 옷의 누끼에 흰 조각이 남고 가장자리가 울퉁불퉁하던 것",
+      "author": "Claude",
+      "date": "2026-11-28T13:45:02Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/074ea36533dd12122633fee2ca6b9f86c05e7bb4",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "81a4b87",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-11-28T09:31:51Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/81a4b8780c8002a2f8bb127af391bc300a2c5429",
+      "repo": "busungtk-landing"
+    },
     {
       "sha": "fd0b051",
       "message": "Use the same weight for itinerary items without a parenthesis",
@@ -2559,142 +2687,6 @@
       "date": "2026-11-18T11:41:43Z",
       "url": "https://github.com/junyoungjang976/life-manager/commit/e26d88a95a0378640ccfe7da9c04ef9bb1ae9105",
       "repo": "life-manager"
-    },
-    {
-      "sha": "cddb1e2",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-11-18T09:31:48Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/cddb1e25bd885096ad2e7ea5588e2df1a7e7d127",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "2c2aec4",
-      "message": "feat: 채용 페이지 지원서 아래에 잡코리아 공고 링크 추가",
-      "author": "junyoungjang976",
-      "date": "2026-11-18T06:20:37Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/2c2aec4324ec1a202347278275cb88e24c6432b1",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "efc7731",
-      "message": "feat: 일정과 이슈도 할 일과 같은 순서로, 체크한 할 일은 날짜순으로",
-      "author": "Claude",
-      "date": "2026-11-18T05:26:57Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/efc77314b0a058233950327636d525443df70f34",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "83f7891",
-      "message": "feat: 추구미 이미지도 파일 저장소에, 새 사진은 늘 저장소로 (옮기기 안내가 다시 뜨지 않게)",
-      "author": "Claude",
-      "date": "2026-11-18T05:21:44Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/83f7891fb32870f3ab985290d4c83059d300e4e6",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "618e3bf",
-      "message": "feat: 아이폰, 아이패드도 다시 기기에 받아 두고 쓰기 (저장 공간이 멈춰 있을 때만 서버에서 바로)",
-      "author": "Claude",
-      "date": "2026-11-18T05:14:27Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/618e3bfcfef4d7f011ec1271196e43b9d1342703",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "758baf0",
-      "message": "feat: 옛 주소 busungtk.com(아임웹) → 새 홈페이지 영구 이동 규칙",
-      "author": "junyoungjang976",
-      "date": "2026-11-18T04:33:49Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/758baf046768ac5743f2020b5a9698e8e3e17dfc",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "13cd9cf",
-      "message": "feat: 옷의 큰 사진과 전신 사진을 파일 저장소 (Firebase Storage) 에 두기",
-      "author": "Claude",
-      "date": "2026-11-18T03:50:43Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/13cd9cf5c832075500466eae7452b5b186aa7e53",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "fd81b90",
-      "message": "feat(invoice): 계산서 발행 요청 글에 신채영 매니저 태그",
-      "author": "junyoungjang976",
-      "date": "2026-11-18T03:15:52Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/fd81b90e90e27be023b5f93c2add44ee7b1ee1cf",
-      "repo": "busungtk-asms"
-    },
-    {
-      "sha": "b7ded87",
-      "message": "fix: 아이폰, 아이패드에서는 기기 저장 공간을 쓰지 않고 서버에서 바로 받기",
-      "author": "Claude",
-      "date": "2026-11-18T00:33:38Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/b7ded87b0c838029312e5da0705aee4d969eca0a",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "c40e0a3",
-      "message": "chore: 사이트맵 날짜를 메뉴 변경 커밋일로 동기화",
-      "author": "junyoungjang976",
-      "date": "2026-11-18T00:05:55Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/c40e0a3d270815be75947c60e6e012e6b886ac91",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "3d2168e",
-      "message": "feat: 전체 메뉴 「어떤 회사인지」에 채용 칸 추가",
-      "author": "junyoungjang976",
-      "date": "2026-11-18T00:05:43Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/3d2168e3bba0905c91a29d7499937fa02812db5e",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "7cda860",
-      "message": "fix: 코디 판에서 옷 그림을 못 받았을 때 흐린 네모가 겹쳐 보이던 문제",
-      "author": "Claude",
-      "date": "2026-11-17T18:38:19Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/7cda86057bc903ab103f7ec064a5a70833d7ac9b",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "48bc5a1",
-      "message": "feat: 채용 지원서 질문을 주관식 다섯 개로 교체 (태도·마인드·문제 해결·흥미·커뮤니케이션)",
-      "author": "junyoungjang976",
-      "date": "2026-11-17T16:42:37Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/48bc5a1308f52549552ddd5691133316d1abbab9",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "36cdea6",
-      "message": "feat: 현장지원팀 채용 페이지(/recruit) + 지원 접수 API",
-      "author": "junyoungjang976",
-      "date": "2026-11-17T09:57:57Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/36cdea68b0612129bed3fed477581cb72e5326de",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "590843d",
-      "message": "docs: 채용 페이지(/recruit)와 지원 접수 API 를 URL 매핑에 기록",
-      "author": "junyoungjang976",
-      "date": "2026-11-17T09:57:57Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/590843d24dd19e8ecdc62d3c2113eb2647f9b528",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "ba933b1",
-      "message": "feat(settings): 설정에 「개발 이력」 탭 — 지난 개발·수정 248건을 요청 단위로",
-      "author": "junyoungjang976",
-      "date": "2026-11-17T09:10:19Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/ba933b1697f0de4a7ab8ac07f950633a47355107",
-      "repo": "busungtk-asms"
-    },
-    {
-      "sha": "a1819eb",
-      "message": "fix: 문의 폼 — 「보고 오신 사례」 상자에 이미 있는 사례는 문의 칸에 다시 채우지 않음",
-      "author": "junyoungjang976",
-      "date": "2026-11-17T09:10:09Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/a1819eba1b5842df5b3afa754a8c8b81fbe76807",
-      "repo": "busungtk-landing"
     }
   ],
   "pull_requests": [
