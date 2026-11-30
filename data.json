@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:08:04.503649Z",
+  "updated_at": "2026-11-30T04:42:14.939994Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -61,15 +61,22 @@
   "summary": {
     "total_commits": 1181,
     "total_prs": 11,
-    "total_issues": 6,
-    "active_days": 67
+    "total_issues": 7,
+    "active_days": 68
   },
   "daily": {
-    "2026-11-29": {
-      "commits": 12,
+    "2026-11-30": {
+      "commits": 7,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
+      "issues_closed": 0
+    },
+    "2026-11-29": {
+      "commits": 18,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 1,
       "issues_closed": 0
     },
     "2026-11-28": {
@@ -185,7 +192,7 @@
       "issues_closed": 0
     },
     "2026-11-12": {
-      "commits": 21,
+      "commits": 19,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -206,7 +213,7 @@
       "issues_closed": 0
     },
     "2026-11-09": {
-      "commits": 55,
+      "commits": 54,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -227,7 +234,7 @@
       "issues_closed": 0
     },
     "2026-11-04": {
-      "commits": 33,
+      "commits": 23,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -537,15 +544,15 @@
   },
   "overtime": {
     "total_commits": 1181,
-    "overtime_commits": 732,
-    "regular_commits": 449,
-    "overtime_rate": 62.0,
-    "weekend_commits": 241,
-    "late_night_commits": 411,
-    "total_hours": 740.1,
-    "regular_hours": 306.9,
-    "overtime_hours": 433.2,
-    "overtime_hour_rate": 58.5,
+    "overtime_commits": 729,
+    "regular_commits": 452,
+    "overtime_rate": 61.7,
+    "weekend_commits": 247,
+    "late_night_commits": 409,
+    "total_hours": 737.2,
+    "regular_hours": 304.9,
+    "overtime_hours": 432.3,
+    "overtime_hour_rate": 58.6,
     "daily_hours": {
       "2026-09-07": {
         "regular_hours": 5.3,
@@ -828,18 +835,18 @@
         "commits": 15
       },
       "2026-11-04": {
-        "regular_hours": 7.9,
-        "overtime_hours": 5.5,
-        "total_hours": 13.4,
+        "regular_hours": 4.5,
+        "overtime_hours": 0,
+        "total_hours": 4.5,
         "is_weekend": false,
-        "commits": 19
+        "commits": 15
       },
       "2026-11-05": {
         "regular_hours": 9,
-        "overtime_hours": 10.9,
-        "total_hours": 19.9,
+        "overtime_hours": 10.0,
+        "total_hours": 19.0,
         "is_weekend": false,
-        "commits": 47
+        "commits": 41
       },
       "2026-11-06": {
         "regular_hours": 1.8,
@@ -853,7 +860,7 @@
         "overtime_hours": 2.0,
         "total_hours": 6.2,
         "is_weekend": false,
-        "commits": 55
+        "commits": 54
       },
       "2026-11-10": {
         "regular_hours": 6.1,
@@ -874,7 +881,7 @@
         "overtime_hours": 2.3,
         "total_hours": 8.4,
         "is_weekend": false,
-        "commits": 21
+        "commits": 19
       },
       "2026-11-13": {
         "regular_hours": 6.7,
@@ -990,10 +997,17 @@
       },
       "2026-11-29": {
         "regular_hours": 0,
-        "overtime_hours": 12.7,
-        "total_hours": 12.7,
+        "overtime_hours": 18.1,
+        "total_hours": 18.1,
         "is_weekend": true,
-        "commits": 15
+        "commits": 21
+      },
+      "2026-11-30": {
+        "regular_hours": 1.4,
+        "overtime_hours": 0.1,
+        "total_hours": 1.5,
+        "is_weekend": false,
+        "commits": 7
       }
     },
     "overtime_by_date": {
@@ -1033,8 +1047,7 @@
       "2026-10-31": 1.9,
       "2026-11-02": 1.5,
       "2026-11-03": 1.8,
-      "2026-11-04": 5.5,
-      "2026-11-05": 10.9,
+      "2026-11-05": 10.0,
       "2026-11-09": 2.0,
       "2026-11-10": 1.6,
       "2026-11-11": 4.3,
@@ -1054,10 +1067,11 @@
       "2026-11-26": 5.1,
       "2026-11-27": 7.7,
       "2026-11-28": 20.1,
-      "2026-11-29": 12.7
+      "2026-11-29": 18.1,
+      "2026-11-30": 0.1
     },
     "overtime_by_hour": [
-      77,
+      71,
       70,
       38,
       21,
@@ -1070,17 +1084,17 @@
       6,
       10,
       19,
-      3,
-      0,
+      6,
+      2,
       12,
       2,
       16,
-      121,
+      122,
       91,
       40,
       56,
-      31,
-      72
+      30,
+      70
     ],
     "work_hours": {
       "start": 9,
@@ -1088,6 +1102,110 @@
     }
   },
   "commits": [
+    {
+      "sha": "075c7c0",
+      "message": "캘린더 날짜 창에서 일정, 할 일, 블로그 지우기",
+      "author": "Claude",
+      "date": "2026-11-30T03:04:58Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/075c7c09b51bda98d08ced5fcecccd65fce4607a",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "0b24470",
+      "message": "fix: PC 에서 날짜 창의 달을 넘기면 항목이 그 달로 옮겨지며 창이 닫히던 것",
+      "author": "Claude",
+      "date": "2026-11-30T02:46:27Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/0b24470027401b976251c710da8c579faabfc2cd",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "867341a",
+      "message": "docs(설계툴): 인수인계 §29 — 쓰는 사람 입장 점검, 고객 도면 동선 범례·도면 이름·「보여 주기」 화면·장비 목록 자리 배포(dp2eaf19g) 기록과 남은 것",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T01:39:59Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/867341a05f5852a0eee46a068679c841d1453d72",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "4e9bd14",
+      "message": "feat(설계툴): 「보여 주기」 화면 — 도구 줄과 옆 칸을 숨기고 도면·3D 만 크게, 보기 전용(끌면 화면 이동만·단축키는 Esc 만·3D 고르기 안 됨), 들어갈 때 방 전",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T01:37:16Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/4e9bd146b4d2285a14367db804bddc54f6983f92",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "3a6b4e1",
+      "message": "feat(설계툴): 장비 목록 자리 넓힘 — 검색칸을 맨 위로, 3D·기성품·단가 거르기 8개를 「거르기」 단추 안으로, 자동 배치 안내를 접힌 한 줄로(1440×900 에서 장비",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T01:37:16Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/3a6b4e1b756f79149b1fce1937766ecff388ecdb",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "d54d990",
+      "message": "fix(설계툴): 자동 배치 도면 이름에서 「자동 배치」를 뺌 — 이 이름이 고객 문서 제목으로 나갔다",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T01:37:16Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/d54d990be8592e86c5c71a654880a5aa5042084d",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "3a97053",
+      "message": "feat(설계툴): 고객용 도면 범례에 동선 설명 — 「음식이 나가는 길」(주황 실선)·「빈 그릇이 돌아오는 길」(파란 점선), 동선 층이 켜져 있고 동선이 있을 때만(도면 PNG",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T01:37:15Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/3a9705319a66c1c75ebb12821fbf5a8ec141411d",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "eb19f23",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T09:31:28Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/eb19f23f94a633b232552f3a6276a93835d20326",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "76ae607",
+      "message": "docs(설계툴): 인수인계 §28 — 레이어 메뉴 「작업」 단추 배포(1t6mjgcnq) 기록, 폰에서 설비 막대가 화면을 가리는 것은 남은 일",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T05:52:14Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/76ae6079678e66757d97166af98a16b220fa33b6",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "450c132",
+      "message": "feat(설계툴): 레이어 메뉴에서 바로 「작업」 묶음 고르기 — 묶음 옆 「작업」 단추(설비 도구로 바꾸고 그 묶음만 그리게), 폰에서는 메뉴를 화면 폭에 맞춰 폄",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T05:50:26Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/450c132e2e942b4ae09d778921e3e27cda3a82f3",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "98974f1",
+      "message": "docs(설계툴): 인수인계 §28 — 상자였던 장비 3D 모양(appliance) 배포(gwt67i141)·프로젝트 상세 미리보기 수정, 아직 상자 18건, 배포하지 않고 둔 레",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T04:42:19Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/98974f13ec462017a4cd0e508549a9cded6a7960",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "0d24aac",
+      "message": "feat(설계툴): 상자로 남아 있던 장비에 3D 모양 — 새 종류 appliance(소프트아이스크림·빙삭기·캔 실링기·넉박스·컵 홀더·음식물 처리기·자동 볶음기·마포 탈수기·키오",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T04:39:59Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/0d24aac1231df6aef922b07ee5c6883462f4b7e8",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "a927200",
+      "message": "fix(설계툴): 프로젝트 상세 — 도면 미리보기가 화면 왼쪽 위에 떠서 제목과 카드를 가리던 것(폰에서는 페이지 전체가 작게 줄어 보임)",
+      "author": "junyoungjang976",
+      "date": "2026-11-29T04:12:32Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/a9272000ea15efb22ac7c31744e76b39211ea780",
+      "repo": "busungtk-kitchen-consulting"
+    },
     {
       "sha": "6ba04c7",
       "message": "docs(설계툴): 인수인계 §27 — 배식·운반·카페·홀 3D 모양 변형 배포(dj23w58sq), 3dkpl 그림 대조 네 묶음 끝, 아직 상자인 주방 장비와 그대로 둔 것",
@@ -2583,110 +2701,6 @@
       "date": "2026-11-19T05:55:23Z",
       "url": "https://github.com/junyoungjang976/life-manager/commit/6e803f3a2f9f219f0c893da2b5ec09b8c582707b",
       "repo": "life-manager"
-    },
-    {
-      "sha": "2af6351",
-      "message": "feat(quote): 견적서 품목을 골라 새 견적서로 따로 만들기",
-      "author": "junyoungjang976",
-      "date": "2026-11-19T05:51:26Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/2af635121b9476e81a2b53862153a3133d544b1f",
-      "repo": "busungtk-asms"
-    },
-    {
-      "sha": "e802926",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-11-19T03:31:44Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/e802926cee5244ed887ba094b7d22c44137f8c17",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "cfcdbb9",
-      "message": "캘린더 날짜 창에서 블로그 날짜도 바꾸기",
-      "author": "Claude",
-      "date": "2026-11-19T03:16:37Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/cfcdbb9f7ce934c1f682c73c3765252668a14091",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "915172c",
-      "message": "캘린더 날짜 창에서 할 일, 일정 날짜 바꾸기",
-      "author": "Claude",
-      "date": "2026-11-19T03:12:19Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/915172c9281adcea862d1b952d7649a270f126c0",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "759e211",
-      "message": "fix: 휴가 등록 반차 시간을 오전 9–13시·오후 14–18시로",
-      "author": "junyoungjang976",
-      "date": "2026-11-18T23:59:04Z",
-      "url": "https://github.com/busungtk/busungtk-daily-report/commit/759e2116a4a6f8a9f07f53988af047762a8c5140",
-      "repo": "busungtk-daily-report"
-    },
-    {
-      "sha": "b8e26f5",
-      "message": "fix: 내 사진은 배경은 그대로 두되, 크기와 자리는 누끼를 딸 때와 똑같이 맞추기",
-      "author": "Claude",
-      "date": "2026-11-18T18:48:43Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/b8e26f5f87cc77aafe47cba9e1beefbe3ff40be8",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "2b46bd5",
-      "message": "revert: 확인 창을 다시 브라우저의 기본 창으로 (ef5be86 되돌림)",
-      "author": "Claude",
-      "date": "2026-11-18T13:25:37Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/2b46bd5c578bfadf0aa509706a0f8216a00f7691",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "50199eb",
-      "message": "fix: 회색 털모자 같은 옷의 가장자리가 삐죽삐죽 파이던 문제 (그림자 지우기가 밝은 올을 그림자로 봄)",
-      "author": "Claude",
-      "date": "2026-11-18T13:22:23Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/50199ebae88a211392c96d27d088e1219e9154cf",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "bea477f",
-      "message": "fix: 옷 지우기가 사진 받기를 기다리느라 안 되던 문제",
-      "author": "Claude",
-      "date": "2026-11-18T12:57:39Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/bea477fe2c27a59aee7c28a3c14be348eacd2a33",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "ef5be86",
-      "message": "fix: 지우기 버튼이 아이폰에서 안 먹던 문제 (확인 창을 앱 안에 그리기)",
-      "author": "Claude",
-      "date": "2026-11-18T12:46:56Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/ef5be86cd855f538761644c4b5e3e81832f198a5",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "46591c7",
-      "message": "feat: 내 사진 (전신 사진) 은 누끼를 따지 않고 고른 사진 그대로 넣기",
-      "author": "Claude",
-      "date": "2026-11-18T12:39:54Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/46591c73abd8c38e3e8e84e1392eccc810568ced",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "4b38588",
-      "message": "fix: 기기의 사진 보관이 멈추면 바로 저장소에서 받기, 여는 데 오래 걸리면 어디서 기다리는지 알리기",
-      "author": "Claude",
-      "date": "2026-11-18T11:49:13Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/4b385886a44c6a09f4a692614072b44c0fe98203",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "e26d88a",
-      "message": "fix: 아이폰, 아이패드는 다시 서버에서 바로 받기 (기기 보관을 켠 뒤로 화면이 안 뜨거나 느렸다)",
-      "author": "Claude",
-      "date": "2026-11-18T11:41:43Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/e26d88a95a0378640ccfe7da9c04ef9bb1ae9105",
-      "repo": "life-manager"
     }
   ],
   "pull_requests": [
@@ -2813,6 +2827,21 @@
     }
   ],
   "issues": [
+    {
+      "number": 18,
+      "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-11-29",
+      "state": "open",
+      "author": "github-actions[bot]",
+      "created_at": "2026-11-29T04:48:37Z",
+      "updated_at": "2026-11-29T04:48:37Z",
+      "closed_at": null,
+      "labels": [
+        "seo",
+        "bot-generated"
+      ],
+      "url": "https://github.com/busungtk/busungtk-landing/issues/18",
+      "repo": "busungtk-landing"
+    },
     {
       "number": 17,
       "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-11-22",
