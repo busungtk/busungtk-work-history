@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:42:14.939994Z",
+  "updated_at": "2026-12-01T12:31:49.023997Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,14 +59,21 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1181,
+    "total_commits": 1183,
     "total_prs": 11,
     "total_issues": 7,
-    "active_days": 68
+    "active_days": 69
   },
   "daily": {
+    "2026-12-01": {
+      "commits": 33,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-11-30": {
-      "commits": 7,
+      "commits": 23,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -94,7 +101,7 @@
       "issues_closed": 0
     },
     "2026-11-26": {
-      "commits": 25,
+      "commits": 15,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -192,7 +199,7 @@
       "issues_closed": 0
     },
     "2026-11-12": {
-      "commits": 19,
+      "commits": 18,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -213,7 +220,7 @@
       "issues_closed": 0
     },
     "2026-11-09": {
-      "commits": 54,
+      "commits": 53,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -227,14 +234,14 @@
       "issues_closed": 0
     },
     "2026-11-05": {
-      "commits": 33,
+      "commits": 8,
       "prs_opened": 1,
       "prs_merged": 1,
       "issues_opened": 0,
       "issues_closed": 0
     },
     "2026-11-04": {
-      "commits": 23,
+      "commits": 15,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -346,7 +353,7 @@
       "issues_closed": 0
     },
     "2026-10-10": {
-      "commits": 49,
+      "commits": 48,
       "prs_opened": 0,
       "prs_merged": 1,
       "issues_opened": 0,
@@ -360,7 +367,7 @@
       "issues_closed": 5
     },
     "2026-10-08": {
-      "commits": 8,
+      "commits": 7,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -543,16 +550,16 @@
     }
   },
   "overtime": {
-    "total_commits": 1181,
-    "overtime_commits": 729,
-    "regular_commits": 452,
-    "overtime_rate": 61.7,
-    "weekend_commits": 247,
-    "late_night_commits": 409,
-    "total_hours": 737.2,
-    "regular_hours": 304.9,
-    "overtime_hours": 432.3,
-    "overtime_hour_rate": 58.6,
+    "total_commits": 1183,
+    "overtime_commits": 700,
+    "regular_commits": 483,
+    "overtime_rate": 59.2,
+    "weekend_commits": 246,
+    "late_night_commits": 389,
+    "total_hours": 737.8,
+    "regular_hours": 310.9,
+    "overtime_hours": 426.9,
+    "overtime_hour_rate": 57.9,
     "daily_hours": {
       "2026-09-07": {
         "regular_hours": 5.3,
@@ -706,7 +713,7 @@
         "overtime_hours": 13.2,
         "total_hours": 22.2,
         "is_weekend": false,
-        "commits": 16
+        "commits": 15
       },
       "2026-10-09": {
         "regular_hours": 9,
@@ -720,7 +727,7 @@
         "overtime_hours": 23.9,
         "total_hours": 23.9,
         "is_weekend": true,
-        "commits": 74
+        "commits": 73
       },
       "2026-10-11": {
         "regular_hours": 0,
@@ -842,11 +849,11 @@
         "commits": 15
       },
       "2026-11-05": {
-        "regular_hours": 9,
-        "overtime_hours": 10.0,
-        "total_hours": 19.0,
+        "regular_hours": 0.2,
+        "overtime_hours": 0.4,
+        "total_hours": 0.6,
         "is_weekend": false,
-        "commits": 41
+        "commits": 8
       },
       "2026-11-06": {
         "regular_hours": 1.8,
@@ -860,7 +867,7 @@
         "overtime_hours": 2.0,
         "total_hours": 6.2,
         "is_weekend": false,
-        "commits": 54
+        "commits": 53
       },
       "2026-11-10": {
         "regular_hours": 6.1,
@@ -881,7 +888,7 @@
         "overtime_hours": 2.3,
         "total_hours": 8.4,
         "is_weekend": false,
-        "commits": 19
+        "commits": 18
       },
       "2026-11-13": {
         "regular_hours": 6.7,
@@ -979,7 +986,7 @@
         "overtime_hours": 5.1,
         "total_hours": 12.6,
         "is_weekend": false,
-        "commits": 19
+        "commits": 9
       },
       "2026-11-27": {
         "regular_hours": 9,
@@ -1003,11 +1010,18 @@
         "commits": 21
       },
       "2026-11-30": {
-        "regular_hours": 1.4,
-        "overtime_hours": 0.1,
-        "total_hours": 1.5,
+        "regular_hours": 7.4,
+        "overtime_hours": 2.0,
+        "total_hours": 9.4,
         "is_weekend": false,
-        "commits": 7
+        "commits": 23
+      },
+      "2026-12-01": {
+        "regular_hours": 8.8,
+        "overtime_hours": 2.3,
+        "total_hours": 11.1,
+        "is_weekend": false,
+        "commits": 33
       }
     },
     "overtime_by_date": {
@@ -1047,7 +1061,7 @@
       "2026-10-31": 1.9,
       "2026-11-02": 1.5,
       "2026-11-03": 1.8,
-      "2026-11-05": 10.0,
+      "2026-11-05": 0.4,
       "2026-11-09": 2.0,
       "2026-11-10": 1.6,
       "2026-11-11": 4.3,
@@ -1068,11 +1082,12 @@
       "2026-11-27": 7.7,
       "2026-11-28": 20.1,
       "2026-11-29": 18.1,
-      "2026-11-30": 0.1
+      "2026-11-30": 2.0,
+      "2026-12-01": 2.3
     },
     "overtime_by_hour": [
-      71,
       70,
+      63,
       38,
       21,
       11,
@@ -1088,11 +1103,11 @@
       2,
       12,
       2,
-      16,
-      122,
-      91,
-      40,
-      56,
+      15,
+      107,
+      93,
+      39,
+      50,
       30,
       70
     ],
@@ -1102,6 +1117,398 @@
     }
   },
   "commits": [
+    {
+      "sha": "79731bd",
+      "message": "docs(설계툴): 인수인계 §38 — 재기 도구 · 새 버전 안내 · 수전 · 후드 3D · 복사 붙여넣기 · 검사 이유(배포 lygk2eoo5 · 1igfhion8) 기록, 직",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T11:20:07Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/79731bd51293fac198de205fbfb2912b960712ed",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "dcfc3a3",
+      "message": "fix(설계툴): 독립 검수 11건 + 직접 써 보다 찾은 2건 — 새 버전 안내는 서버에서 확인한 뒤에만(통신 끊김과 구분, 오른쪽 아래 카드·닫기), 추정 후드에 「설치 높이 ",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T11:16:00Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/dcfc3a3cf620e379be479f1ace56de27b793f6fd",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "514b0b7",
+      "message": "feat(설계툴): 장비 복사·붙여넣기(Ctrl+C/V · 단추, 다른 도면에도) + 고른 장비의 검사 지적 이유를 캔버스에 한 줄로",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T10:53:07Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/514b0b79e610a5f49d294685056c920b1b68d2a4",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "1389faa",
+      "message": "feat(설계툴): 후드 3D — 설치 높이를 몰라도 천장에 붙인 후드 모양으로 그리고 설치 높이를 넣으라는 안내를 보임(값은 저장하지 않음)",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T10:53:07Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/1389faae19509c7886de12bbf9cb50fed7ebc041",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "b40f7da",
+      "message": "feat(설계툴): 싱크 수전 표시를 알아볼 수 있게 — 볼마다 주둥이 선·끝 원·손잡이 막대(회전하면 어느 쪽이 뒤인지 보임)",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T10:53:07Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/b40f7da15cf1f4a7ff2b7ec9c5052d3b72a1cdde",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "e16abed",
+      "message": "fix(설계툴): 새 버전 배포 뒤 열려 있던 화면에서 내보내기가 계속 실패하던 것 — 코드 묶음을 못 받으면 화면 위에 새로고침 안내를 띄우고, 실패 문구도 새로고침으로 안내",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T10:53:06Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/e16abedc4613459be7f97530a55a0a340674e659",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "f2e04b9",
+      "message": "fix(설계툴): 재기 도구 독립 검수 5건 — 꺼 둔 층의 장비에 붙지 않게, 도면이 바뀌면(되돌리기·옮기기·복원) 잰 선 지우기, 3D 전환 때 비우기, 거리 글자를 선 옆으로",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T10:28:03Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/f2e04b99ea37b14fbbc60c446bc9b28ab226de98",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "634e070",
+      "message": "feat(설계툴): 「재기」 도구 — 두 점을 탭해 거리를 잼(모서리·변·눈금 순으로 붙음, 비스듬하면 가로·세로도 같이), 도면·되돌리기 기록에는 남지 않음",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T10:18:37Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/634e0701d011a231484410a340859eb79b6dca2d",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "1484df1",
+      "message": "docs(설계툴): 인수인계 §37 — 장비 리스트(엑셀) 내보내기 · 배관 구경 칸(배포 lluuo2gno) 기록, 검수에서 고친 것과 남은 것",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T08:36:23Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/1484df1dcb51f1d618bc4bd339f780ae4b118c5b",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "7a340a2",
+      "message": "fix: 아이폰에서 날짜 창이 열리자마자 오늘 날짜로 정해지며 닫히던 것, 날짜 메뉴가 키보드에 가리던 것",
+      "author": "Claude",
+      "date": "2026-12-01T08:34:22Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/7a340a2f7e0c74320f60782b0d2d1fc36a5cdee8",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "f8bbdb3",
+      "message": "fix(설계툴): 장비 리스트 독립 검수 4건 — 똑같아 보이는 줄이 둘로 갈리지 않게(모름과 0 은 한 줄), 품명·비고 줄 바꿈, 열 글자·행 17칸 시험 보강, 묶음 설명 고",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T07:29:03Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/f8bbdb39a6ea910e5be97ed1b12f1e88bcc6f57b",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "07708c6",
+      "message": "feat(설계툴): 내보내기에 장비 리스트(엑셀) — 번호·품명·치수·수량·급수·배수·가스·전기를 쓰던 리스트 양식 한 장으로(금액 없음), 엑셀 묶음은 누를 때만 내려받음",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T07:19:34Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/07708c6692ab18094f1f62028dd44f94cc1cc7cd",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "36c2861",
+      "message": "feat(설계툴): 장비 설비 조건에 배관 구경 칸 — 급수·온수·배수·가스 구경을 고름(필요한 설비일 때만 보임, 필요 없음으로 바꾸면 같이 지움), 고를 수 없는 값은 서버가 ",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T07:19:34Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/36c28616230212823cc3368312871e52beb8eecd",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "7b00bf7",
+      "message": "feat(quote): 견적서 목록에서 여러 건을 골라 PDF 한꺼번에 저장",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T06:18:58Z",
+      "url": "https://github.com/busungtk/busungtk-asms/commit/7b00bf7e0ca1c7e89958745781035f64d5cef426",
+      "repo": "busungtk-asms"
+    },
+    {
+      "sha": "f8704ee",
+      "message": "docs(설계툴): 인수인계 §36 — 도면 가져오기 2차 보강 · 리스트 대조 심볼(배포 2csuap2rf) 기록, 검수에서 고친 것과 남은 것",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T06:11:38Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/f8704eefcc0b93288ea99dcb1fef2dccbfcb6636",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "f5d11d8",
+      "message": "fix(설계툴): 심볼 묶음 3 독립 검수 4건 — 「소독고」도 소독장 표기로, 분쇄기·세미기·세절기 이름 규칙을 좁힘, 밥 배식대 판정을 밥 담는 배식대 이름으로만",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T05:55:46Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/f5d11d8c2db1c4c3ce3580f9917e0437d2b68145",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "86997cc",
+      "message": "fix(설계툴): 도면 가져오기 독립 검수 8건 — 굽은 벽이 사라지지 않게, 벽 없는 구역 추천 막기, 번호 표시 거르기를 원·낱선 사각에도, 방 윤곽을 장비로 추천하지 않게, ",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T05:28:35Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/86997cc05ae1468d8d8432094f7b0a0b1754434a",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "336ac6b",
+      "message": "feat(설계툴): 2D 심볼 — 실제 급식실 도면·리스트와 대조해 3종 표기를 고치고 5종을 새로 넣음(심볼 탭에서 고를 수 있음)",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T05:18:12Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/336ac6b1935ecaded2ecc05d566645f51beaf077",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "ccfbcdf",
+      "message": "fix(설계툴): 도면 가져오기 — 섞인 건축 레이어의 벽 판정을 「길이 가중 평균 1.5m 이상」으로(짧은 잡선이 개수로 많아도 긴 벽선이 길이의 대부분이면 벽)",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T05:04:38Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/ccfbcdf155babc7b475c15bd2159b6a62edb78b2",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "6fc47da",
+      "message": "feat(설계툴): 도면 가져오기 — 건축 레이어 하나에 벽·문·창이 섞인 도면, 낱선으로 그린 주방기구, 벽 레이어의 문 호를 읽는다 + 주방 구역 추천",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T04:58:51Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/6fc47da65eff8cb362beab41abe5fde1bfa0ff57",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "b6f64e0",
+      "message": "docs(설계툴): 인수인계 §35 — 3D 문짝 · 「심볼」 탭(배포 oa49pm4p9) 기록, 검수에서 고친 것과 남은 것",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T04:20:47Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/b6f64e0d44bf08fe117f89a1bdfc37f356a56e8d",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "01583dd",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T03:31:19Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/01583dd47c0b6b1083a747443c8899b52ff2939f",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "1d90c32",
+      "message": "fix(설계툴): 심볼 탭 독립 검수 4건 — 고른 카드 그림대로 나오게(이름의 변형 낱말이 남지 않게), 「지금 심볼」이 실제 그림과 맞게, 「같은 장비 모두」는 선택이 바뀌면 ",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T03:12:06Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/1d90c32513f57caae9d6b79b499c4c20a07c4c63",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "b0a8f8f",
+      "message": "docs(standards): 사용성 표준 I20 — 숫자 칸에 type=\"number\" 를 쓰지 않는다",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T03:06:47Z",
+      "url": "https://github.com/busungtk/busungtk-asms/commit/b0a8f8f166fe1965ad40a9dc31ac74766c3c3085",
+      "repo": "busungtk-asms"
+    },
+    {
+      "sha": "05b3618",
+      "message": "fix(order): 판매가·매입가·수량 칸을 글자 칸으로 — 끌어 고른 표시가 보이게",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T03:06:43Z",
+      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/05b361885e74291c436b514334fb4d52585e3a1a",
+      "repo": "busungtk-order-tracker"
+    },
+    {
+      "sha": "db38fd5",
+      "message": "fix(설계툴): 3D 문짝 독립 검수 3건 — 깨진 값에서는 문짝을 만들지 않음, 손잡이 자리를 계산 쪽에 두고 테스트, 벽 바깥 면에서 시작하는지 정확한 값으로 확인",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T02:59:02Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/db38fd51490c2e03d27d5d8f50831bb823527254",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "cc40964",
+      "message": "feat(설계툴): 「심볼」 탭 — 자동으로 붙은 심볼이 안 맞을 때 장비를 고르고 목록에서 다른 심볼로 바꾼다(2D 심볼·3D 모양 같이)",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T02:57:10Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/cc409643aba9aa419541fc25926013bebe3a5978",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "2569199",
+      "message": "feat(설계툴): 3D 에서 여닫이 문짝을 그린다 — 평면의 문짝 선과 같은 자리에 열린 모습(경첩 쪽·안/밖·두 짝 반영) + 손잡이",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T02:43:15Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/25691999baa79d52e9167a46062fdb80d03185a6",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "336e6b6",
+      "message": "feat: 일정표 끝에서 휠을 한 번 더 굴리면 다음·지난 달(주)로 넘어간다",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T01:41:45Z",
+      "url": "https://github.com/busungtk/busungtk-daily-report/commit/336e6b606bd5f04e8b641ef9770a3fc0caef5e19",
+      "repo": "busungtk-daily-report"
+    },
+    {
+      "sha": "dd9d6b6",
+      "message": "docs(설계툴): 인수인계 §34 — 한 짝 문 경첩 쪽 고르기 · 2D 심볼 5종(배포 98g4sw6h5) 기록, 검수에서 고친 것과 남은 것",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T01:36:37Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/dd9d6b63bfca251994276d2cc857c283fdbf3522",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "815193d",
+      "message": "feat(설계툴): 2D 심볼 5종을 도면 표기대로 — 세움 취반기·눈꽃 빙수기·에스프레소 머신·커피 그라인더·인덕션 화구",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T00:27:29Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/815193d2f5281a2cfeda6c305381d13c14138e2b",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "0a59383",
+      "message": "fix(설계툴): 문 경첩 쪽 독립 검수 3건 — 끝 쪽 경첩 문은 폭을 바꿔도 경첩 자리가 그대로, 열리는 방향을 모르는 문에는 경첩 단추를 숨김, 테스트 보강",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T00:20:41Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/0a59383289ab4a6e8eaee4e5003f23d71e7e2819",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "b239d06",
+      "message": "feat(설계툴): 한 짝 문의 경첩 쪽(좌·우)을 고를 수 있게 — 속성 탭 「경첩 위치」 단추, 평면·DXF 내보내기·변경 기록 반영",
+      "author": "junyoungjang976",
+      "date": "2026-12-01T00:14:07Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/b239d062fda6d40251ef2a1e9de4715311c761ec",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "8174095",
+      "message": "docs(설계툴): 인수인계 §33 — 도면 가져오기 자동 추천 보강(배포 mu7m5i2u1) 기록, 검수에서 고친 10건과 남은 오판",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T10:59:35Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/8174095e9d3f64db79e160284338b076985fca00",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "2062833",
+      "message": "fix(설계툴): 도면 가져오기 자동 추천 독립 검수 10건 — 열린 평면이 덩어리 하나로 잘리지 않게(장비·기둥까지 이어 묶고 15m 안은 합침, 뚜렷하지 않으면 예전 범위), ",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T10:49:18Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/2062833ca12b3e9b14ac98acc93988aa94389e46",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "4adc434",
+      "message": "docs(설계툴): 인수인계 §31 벽 한계·양여닫이 문·벽까지 거리(배포 diesxeobh) · §32 2D 심볼 도면 표기 관례(배포 gfgshui2j) — 검수에서 고친 것,",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T10:30:30Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/4adc434fabe9fecf79ce79e63f83ff3123b03fdb",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "944dea8",
+      "message": "feat(설계툴): 도면 가져오기 자동 추천 보강 — 벽·기둥·장비 레이어를 선 모양으로도 찾고, 여러 장이 든 파일에서 가장 큰 평면도 덩어리를 고른다",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T10:29:06Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/944dea8b5a35a64a18ab7e9b3ed527ad353ae6fb",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "1c2ea74",
+      "message": "fix(설계툴): 2D 심볼 독립 검수 2건 — 문 열림 호가 이웃 장비에 가려지지 않게 장비 층 맨 위에 그리고, 심볼 계산을 기억한다",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T10:17:29Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/1c2ea7468f799ad7fb9b24e802ad8d69c4c4f8dd",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "cad3d5d",
+      "message": "feat(설계툴): 2D 평면 심볼 19종을 도면 표기 관례대로 다시 그림 — 참고 도면과 종류별로 나란히 놓고 대조",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T10:07:12Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/cad3d5d6b5191d7037406377f6def42134ad0e3b",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "b98ad21",
+      "message": "Merge branch 'claude/wall-limit-double-door' into claude/elastic-morse-7a8675",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T08:48:11Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/b98ad215790dd47c97a39bb7988c146ac2112100",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "34f614c",
+      "message": "feat(설계툴): 문·창·기둥·설비에도 벽까지 거리 — 고르거나 놓자마자 장비처럼 주황 점선과 숫자가 뜬다",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T08:47:46Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/34f614c1ec52ae36a73c8dbf07bb9e5dbeeadaa0",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "e807ed8",
+      "message": "feat(설계툴): 양여닫이 문(두 짝) — 문 속성에 「한 짝 / 두 짝」, 호 두 개가 가운데서 만난다",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T08:47:46Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/e807ed8244fa7fb070aaa0248ddf76068dff5d0a",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "011280b",
+      "message": "feat(설계툴): 벽 한계 — 닫힌 방에서 장비·설비 표시가 내벽 선 밖으로 나가지 않는다",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T08:47:45Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/011280bad5d6f5f4398cf642382f8e3cfca99248",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "93aabd6",
+      "message": "merge: master(단계 줄 검수 수정 d06c49e · 인수인계 §30)를 심볼 작업 브랜치로",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T06:05:34Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/93aabd670b61807bdc8d1c4962d98ede6e7ab18c",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "ac241b1",
+      "message": "docs(설계툴): 인수인계 §30 — 상자 장비 52종 3D 모양 + 단계 줄 배포(4zlucvgkp) 기록, 독립 검수에서 고친 8건과 남은 것",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T06:05:24Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/ac241b1ea86e61e9a78e76522b1d267b63e47237",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "d06c49e",
+      "message": "fix(설계툴): 단계 줄 독립 검수 8건 — 옆 칸·덮개에서 고르면 단계가 따라가고(흐린 장비·벽이 골라진 채 Delete 로 지워지던 길), 홈에서 연 안내가 편집기에서도 전체",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T06:02:21Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/d06c49edf80a43d0b2ede882570bbc109a5d6d60",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "084a370",
+      "message": "feat(설계툴): 2D 평면 심볼을 상자 아닌 모든 종류로(12 → 38종류 + appliance 변형별), 상부 장비 층에도 심볼, 농도 45% → 70% — 삼우 도면과의 제",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T04:29:37Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/084a37070eb5a5b4c49e1c0782df848e65e60c23",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "02daf27",
+      "message": "feat(설계툴): 단계 줄 — ① 방 → ② 장비 → ③ 설비(전기·수도·가스·배기·바닥·턱) → ④ 확인 → ⑤ 내보내기 + 「전체」. 단계마다 그 단계 도구만 보이고 다른 단",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T04:29:37Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/02daf27ab7750c7b7f9da88d0964a7a8b14a2cfe",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "823ca72",
+      "message": "feat(설계툴): 상자로 남아 있던 장비 52종에 3D 모양 — appliance 변형 21개(말통·아이스빈·더스트빈·쓰레기통·피처린서 3·디퍼웰·시럽 선반·파우더 선반·리드 홈",
+      "author": "junyoungjang976",
+      "date": "2026-11-30T04:29:36Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/823ca72e57bbdc1c809a7874baaee5a4f3c557ae",
+      "repo": "busungtk-kitchen-consulting"
+    },
     {
       "sha": "075c7c0",
       "message": "캘린더 날짜 창에서 일정, 할 일, 블로그 지우기",
@@ -1692,86 +2099,6 @@
       "author": "junyoungjang976",
       "date": "2026-11-26T13:55:36Z",
       "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/84751c8768c6e9dc448da431de5cace115d0a0f4",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "e7c5a78",
-      "message": "docs: 제품군 모델 검수 반영표 · 사내 경로 축약 · 덧붙이기 순서 주의",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T12:45:53Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/e7c5a78e51069de073fe7b9c7980aa8fffe99581",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "9805050",
-      "message": "test: 끝말 반례·기존 장비 종류 분포 회귀·작은 크기·3P 시험, 거래처 이름 삭제",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T12:45:53Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/980505096f92060c5bfad944bfbd0c37f3db0cce",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "e1b39a8",
-      "message": "fix(설계툴): 배식·운반 규칙이 끝말 종류를 가로채지 않게 · 컨베이어·냉장 예외 · loft 하한 · 제조사 낱말 삭제",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T12:45:52Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/e1b39a83314c4bb04a223ce7c191de1158c246d5",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "a6700d6",
-      "message": "feat(설계툴): 제작도 장비 시험 — 개수·id·3D 종류·검색·견적",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T12:30:37Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/a6700d60c5f70a224a7a9948545fa1204eb87b5a",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "4250dad",
-      "message": "feat(설계툴): 카탈로그에 제작도 장비 20품목·54종 덧붙임(1,374 → 1,428)",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T12:30:37Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/4250dad5df6e20a1bb3a89c562be283d95928715",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "c3e9244",
-      "message": "feat(설계툴): 제작도 출처 fab — 타입·덧붙이기 스크립트·식판 디스펜서 규칙",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T12:30:37Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/c3e92449f1e82ecda36c3e815be914ada1971996",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "9a58af5",
-      "message": "fix(설계툴): 자율배식대 — 제작도 높이는 상판 높이, 가드는 높이 1,150 이상으로 적힌 장비에만 얹는다",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T11:11:40Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/9a58af5cddcfb2b1961df5ff4d887bb042788262",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "31689e7",
-      "message": "test(설계툴): 제품군 모델 7종 — 크기별 바깥 상자·옵션·이름 표",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T11:08:36Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/31689e7377889ec603426fa9bc76b132c7ea6442",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "5d35b6d",
-      "message": "feat(설계툴): 배식·운반 설비 7종 제품군 모델 — 종류·이름 규칙과 부품 모양",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T11:08:35Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/5d35b6ded26a438fd74cac7d306ec1dcf9e12cd1",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "3ac23b9",
-      "message": "docs(설계툴): 기획 — 설비 제품군 목록 15군과 3D 제품군 모델(제작도·점검표 근거)",
-      "author": "junyoungjang976",
-      "date": "2026-11-26T10:04:36Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/3ac23b9e61b4b2dfa12f03764a4186361cceac4c",
       "repo": "busungtk-kitchen-consulting"
     },
     {
@@ -2389,318 +2716,6 @@
       "date": "2026-11-23T01:55:36Z",
       "url": "https://github.com/busungtk/busungtk-order-tracker/commit/6608f20046003561998c2ac6ce82a25021378763",
       "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "c4515c0",
-      "message": "fix(handoff): 도착지 「현장 주소」를 고른 기존 현장의 주소로 — 고객 주소와 같은 값을 읽어 늘 안 보이던 것 (검수 MAJOR)",
-      "author": "junyoungjang976",
-      "date": "2026-11-23T01:26:39Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/c4515c08309612c077f35dc005d0aa5f5ef089ab",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "ea68532",
-      "message": "fix(import): 견적서 업로드가 ASMS 견적서를 못 읽던 것 — 「품  목」처럼 띄어 쓴 머리줄, 그림 PDF 안내",
-      "author": "junyoungjang976",
-      "date": "2026-11-23T01:22:35Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/ea685327c0f45407ec804a53d587c2fb011dde50",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "8635f56",
-      "message": "feat(order): 발주 품목을 단가 라이브러리에서 찾아 넣기 — 부가세 별도, 판매가는 ASMS와 같은 규칙",
-      "author": "junyoungjang976",
-      "date": "2026-11-23T01:15:52Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/8635f56c2d53dd8607ded4a10cd7eebc65b6aeae",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "68fc53c",
-      "message": "fix(handoff): ASMS 넘김 화면 도착지에 현장 주소·직접 입력 — 고객 주소가 비면 회사 하나만 남던 것",
-      "author": "junyoungjang976",
-      "date": "2026-11-23T01:07:17Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/68fc53c9479db5dc0618be891173be48cc25a07b",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "b749b72",
-      "message": "fix: 누끼의 배경 지우기가 흰 줄무늬를 따라 옷 안쪽까지 지우던 것",
-      "author": "Claude",
-      "date": "2026-11-22T14:02:49Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/b749b72ab9232f4447d33352b5e9f6789917dc0e",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "2909db8",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-11-22T09:31:12Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/2909db8f6a81830891d341d51358fe1e8bd63875",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "01aa9d8",
-      "message": "코디 편집: PC 의 판 아래 버튼도 휴대폰과 같게",
-      "author": "Claude",
-      "date": "2026-11-22T08:29:25Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/01aa9d8b5431daa01693d5d46f476ac6476f777f",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "120a5ba",
-      "message": "코디 편집: PC 에서도 반전 버튼은 그림만",
-      "author": "Claude",
-      "date": "2026-11-22T08:24:41Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/120a5ba341fd6ef8a7781f87f3f95a15811eb903",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "0f3411a",
-      "message": "코디 편집: 휴대폰에서 반전 버튼도 그림만",
-      "author": "Claude",
-      "date": "2026-11-22T08:21:35Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/0f3411a3c42cbee93e9f21fe197694565246ac75",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "a99e71c",
-      "message": "코디 편집: 휴대폰에서 판 아래 버튼을 한 줄로",
-      "author": "Claude",
-      "date": "2026-11-22T08:20:12Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/a99e71cfedcb673c1265d3244d0412c1c9afd327",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "80d200e",
-      "message": "일정과 이슈, 블로그도 날짜를 다른 달로 바꾸면 그 달로 옮기기",
-      "author": "Claude",
-      "date": "2026-11-22T08:02:20Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/80d200e4ee3f92775543de3ad7690277702202c2",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "66b8dce",
-      "message": "할 일의 날짜를 다른 달로 바꾸면 그 달의 할 일로 옮기기",
-      "author": "Claude",
-      "date": "2026-11-22T07:51:08Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/66b8dcef36704f06f6596561c87fc3dba1fc3fd9",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "a72d1fc",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-11-22T03:31:18Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/a72d1fc920eb37a6fb3cbc5b71b43423e59ddba8",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "534263b",
-      "message": "코디 판의 옷 좌우 반전",
-      "author": "Claude",
-      "date": "2026-11-21T20:01:02Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/534263b086630ed4d47dfb2c6060f4d38ee3fb30",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "5450255",
-      "message": "옷장에서 휴대폰도 옷을 꾹 눌러 지우기",
-      "author": "Claude",
-      "date": "2026-11-21T18:45:22Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/5450255c58ecfe02b3dfd4603d19f72f78dc2f3a",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "3f4272a",
-      "message": "fix: 누끼에 흰 배경이 옷처럼 끼어 들어가던 것 (줄무늬 옷)",
-      "author": "Claude",
-      "date": "2026-11-21T18:37:31Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/3f4272a4b6935e582220b1f09b43a5a5f5032984",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "c3f02d5",
-      "message": "코디 목록 메뉴에 지우기 추가",
-      "author": "Claude",
-      "date": "2026-11-21T18:15:10Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/c3f02d5b845448c0820dd2e73227e4ae50fd96dd",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "b152487",
-      "message": "코디 목록에서 바로 복제하기",
-      "author": "Claude",
-      "date": "2026-11-21T18:12:30Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/b152487a4681f5a313cfa2ac0784698a72208ad0",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "6f36d2f",
-      "message": "코디 복제 버튼",
-      "author": "Claude",
-      "date": "2026-11-21T18:07:43Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/6f36d2ff4989d5c868d09453d0a125374106ae15",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "97c919c",
-      "message": "여행 코디 목록에서는 메모를 숨기고 이름만 보이게",
-      "author": "Claude",
-      "date": "2026-11-21T14:42:46Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/97c919c88e0f2552671e4f73c148cb15442f18ff",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "cfb80b4",
-      "message": "코디 메모를 이름 아래 한 줄 전체로, 여러 줄 적을 수 있게",
-      "author": "Claude",
-      "date": "2026-11-21T14:41:40Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/cfb80b4ad6f1a8aeaecb8546e00961d03a449701",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "3f387ce",
-      "message": "코디 이름, 메모 칸의 안내 글을 짧게",
-      "author": "Claude",
-      "date": "2026-11-21T14:39:16Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/3f387ceb622a5c16256f5d2afeb75b0dbfd79f46",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "60d7340",
-      "message": "코디 이름 밑에 메모를 적을 수 있게",
-      "author": "Claude",
-      "date": "2026-11-21T14:34:14Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/60d73409e633d96d8cfd6142da066ecfc8913c9a",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "52a6c9d",
-      "message": "fix: 사진에 꽉 찬 물건 (스타킹 신은 다리 등) 의 누끼가 반쯤 투명하게 따지던 것",
-      "author": "Claude",
-      "date": "2026-11-21T11:36:17Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/52a6c9df81da3cbc443cc819708ec55dc1ae08f2",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "2eb7532",
-      "message": "fix: 세로로 긴 사진 (휴대폰 화면 캡처) 의 누끼에서 옷 몸통이 빠지던 것",
-      "author": "Claude",
-      "date": "2026-11-21T07:08:27Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/2eb75324a0442fa2d19d3451d9d78949d9e63833",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "b006a86",
-      "message": "fix: 사진 고르는 버튼이 아이폰에서 한 번 취소한 뒤 다시 안 열리던 것",
-      "author": "Claude",
-      "date": "2026-11-21T06:38:07Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/b006a8669661cdda488aa8e426c359d9ca082a0d",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "78aed22",
-      "message": "확인 창의 지우기 버튼을 붉은색 대신 검정으로",
-      "author": "Claude",
-      "date": "2026-11-20T18:44:08Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/78aed228fe300d49098789a146158e0c96dcb7ff",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "8a51e49",
-      "message": "fix: 지울까요 확인 창을 앱 안에 그리기 (아이폰에서 기본 창이 안 뜨던 문제)",
-      "author": "Claude",
-      "date": "2026-11-20T18:42:56Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/8a51e4984e182c11acad9b73c79890ab5a6da397",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "d8aaca2",
-      "message": "fix: 코디 지우기가 서버 대답을 기다리느라 멈춘 것처럼 보이던 것",
-      "author": "Claude",
-      "date": "2026-11-20T18:22:53Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/d8aaca2d13978dd10468c1cb66afe17733a8a468",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "0952cf4",
-      "message": "fix(ui): 상태 12가지 색을 서로 다른 색으로 — 연한 6개·진한 6개",
-      "author": "junyoungjang976",
-      "date": "2026-11-20T07:39:01Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/0952cf4e852a12e2b39e0ddfb415fa6d2748f32a",
-      "repo": "busungtk-asms"
-    },
-    {
-      "sha": "cbb27a5",
-      "message": "feat(order): 새 발주에 사진 2장 첨부 — 발주 메일에 같이 붙고 업체 발주서 화면에서 내려받기",
-      "author": "junyoungjang976",
-      "date": "2026-11-20T06:51:46Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/cbb27a555b9ab7eb2aa30c7934101af032f2db0b",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "fbe30e3",
-      "message": "chore(db): 발주 첨부 사진 보관함 order-files — 운영 적용 기록",
-      "author": "junyoungjang976",
-      "date": "2026-11-20T06:51:46Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/fbe30e3ce2a1ef5288194fadde7001a87f194c5f",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "9af0012",
-      "message": "fix(select): 선택 칸 오른쪽 화살표가 두 개 겹치던 것",
-      "author": "junyoungjang976",
-      "date": "2026-11-20T06:18:52Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/9af0012aa1087bc1c0ef8460a3e8c102b960b7eb",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "81bf2be",
-      "message": "fix(order): 받는 담당자 첫 줄에 업체 관리의 담당자명을 보인다",
-      "author": "junyoungjang976",
-      "date": "2026-11-20T06:11:00Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/81bf2becdfd8de81ecb52e3f170ad708d09177d7",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "16e006b",
-      "message": "fix(modal): 창이 화면보다 길면 「수정」 버튼이 안 보이던 것 — 높이 제한 + 안쪽 굴림",
-      "author": "junyoungjang976",
-      "date": "2026-11-20T06:02:33Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/16e006b06c6a2044f37a211c62fd58c67be2d578",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "9d3846f",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-11-20T03:31:34Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/9d3846ff022e7bb0ac4742d46c1c61f340a74cdb",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "5b63cfc",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-11-19T09:31:26Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/5b63cfcfb3c2c50d302995dce859db68f2264c0c",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "de1f52f",
-      "message": "feat(quote): 품목 나누기 — 고를 때 양쪽 합계, 저장하면 원래 견적서에서 빠짐",
-      "author": "junyoungjang976",
-      "date": "2026-11-19T06:19:16Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/de1f52fc3593f4aece0b9a2f249e67707c0ab41a",
-      "repo": "busungtk-asms"
-    },
-    {
-      "sha": "6e803f3",
-      "message": "옷장 화면에서도 옷을 오른쪽 클릭해 지우기",
-      "author": "Claude",
-      "date": "2026-11-19T05:55:23Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/6e803f3a2f9f219f0c893da2b5ec09b8c582707b",
-      "repo": "life-manager"
     }
   ],
   "pull_requests": [
