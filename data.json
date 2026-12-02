@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:31:49.023997Z",
+  "updated_at": "2026-12-02T18:44:19.358256Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -62,9 +62,16 @@
     "total_commits": 1183,
     "total_prs": 11,
     "total_issues": 7,
-    "active_days": 69
+    "active_days": 70
   },
   "daily": {
+    "2026-12-02": {
+      "commits": 2,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-01": {
       "commits": 33,
       "prs_opened": 0,
@@ -220,7 +227,7 @@
       "issues_closed": 0
     },
     "2026-11-09": {
-      "commits": 53,
+      "commits": 51,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -551,15 +558,15 @@
   },
   "overtime": {
     "total_commits": 1183,
-    "overtime_commits": 700,
-    "regular_commits": 483,
-    "overtime_rate": 59.2,
+    "overtime_commits": 701,
+    "regular_commits": 482,
+    "overtime_rate": 59.3,
     "weekend_commits": 246,
-    "late_night_commits": 389,
-    "total_hours": 737.8,
-    "regular_hours": 310.9,
-    "overtime_hours": 426.9,
-    "overtime_hour_rate": 57.9,
+    "late_night_commits": 390,
+    "total_hours": 743.8,
+    "regular_hours": 316.4,
+    "overtime_hours": 427.4,
+    "overtime_hour_rate": 57.5,
     "daily_hours": {
       "2026-09-07": {
         "regular_hours": 5.3,
@@ -867,7 +874,7 @@
         "overtime_hours": 2.0,
         "total_hours": 6.2,
         "is_weekend": false,
-        "commits": 53
+        "commits": 51
       },
       "2026-11-10": {
         "regular_hours": 6.1,
@@ -1022,6 +1029,13 @@
         "total_hours": 11.1,
         "is_weekend": false,
         "commits": 33
+      },
+      "2026-12-02": {
+        "regular_hours": 5.5,
+        "overtime_hours": 0.5,
+        "total_hours": 6.0,
+        "is_weekend": false,
+        "commits": 2
       }
     },
     "overtime_by_date": {
@@ -1083,7 +1097,8 @@
       "2026-11-28": 20.1,
       "2026-11-29": 18.1,
       "2026-11-30": 2.0,
-      "2026-12-01": 2.3
+      "2026-12-01": 2.3,
+      "2026-12-02": 0.5
     },
     "overtime_by_hour": [
       70,
@@ -1104,7 +1119,7 @@
       12,
       2,
       15,
-      107,
+      108,
       93,
       39,
       50,
@@ -1117,6 +1132,22 @@
     }
   },
   "commits": [
+    {
+      "sha": "5a97278",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-02T09:31:07Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/5a97278ecc5c0a6a316efd0fabb4fb73139f70af",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "874d6f2",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-02T03:31:30Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/874d6f263af737d05007d3d76d76ff26c4fc13c7",
+      "repo": "busungtk-landing"
+    },
     {
       "sha": "79731bd",
       "message": "docs(설계툴): 인수인계 §38 — 재기 도구 · 새 버전 안내 · 수전 · 후드 3D · 복사 붙여넣기 · 검사 이유(배포 lygk2eoo5 · 1igfhion8) 기록, 직",
@@ -2699,22 +2730,6 @@
       "author": "junyoungjang976",
       "date": "2026-11-23T02:18:46Z",
       "url": "https://github.com/busungtk/busungtk-order-tracker/commit/3959b91f0164f1cb5a5289c0179400ee81525af9",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "0eabdf3",
-      "message": "feat(order): 발주 화면에서 새 현장 추가 — 만들면 그 현장이 골라지고 발주가 현장 「발주」 탭에 묶인다",
-      "author": "junyoungjang976",
-      "date": "2026-11-23T01:59:32Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/0eabdf39c2e5e12b9db3054ff66adc51036013ec",
-      "repo": "busungtk-order-tracker"
-    },
-    {
-      "sha": "6608f20",
-      "message": "feat(order): 「단가 라이브러리에서 찾기」 새 기능 안내 — 11-30까지 7일만 표시",
-      "author": "junyoungjang976",
-      "date": "2026-11-23T01:55:36Z",
-      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/6608f20046003561998c2ac6ce82a25021378763",
       "repo": "busungtk-order-tracker"
     }
   ],
