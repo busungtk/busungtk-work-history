@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:46:36.915559Z",
+  "updated_at": "2026-12-05T04:52:15.499015Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,14 +59,14 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1216,
+    "total_commits": 1217,
     "total_prs": 11,
     "total_issues": 7,
     "active_days": 72
   },
   "daily": {
     "2026-12-04": {
-      "commits": 12,
+      "commits": 13,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -571,15 +571,15 @@
     }
   },
   "overtime": {
-    "total_commits": 1216,
-    "overtime_commits": 696,
+    "total_commits": 1217,
+    "overtime_commits": 697,
     "regular_commits": 520,
-    "overtime_rate": 57.2,
+    "overtime_rate": 57.3,
     "weekend_commits": 245,
-    "late_night_commits": 392,
-    "total_hours": 754.0,
+    "late_night_commits": 393,
+    "total_hours": 754.1,
     "regular_hours": 325.7,
-    "overtime_hours": 428.3,
+    "overtime_hours": 428.4,
     "overtime_hour_rate": 56.8,
     "daily_hours": {
       "2026-09-07": {
@@ -1060,10 +1060,10 @@
       },
       "2026-12-04": {
         "regular_hours": 7.4,
-        "overtime_hours": 2.7,
-        "total_hours": 10.1,
+        "overtime_hours": 2.8,
+        "total_hours": 10.2,
         "is_weekend": false,
-        "commits": 12
+        "commits": 13
       }
     },
     "overtime_by_date": {
@@ -1127,7 +1127,7 @@
       "2026-11-30": 2.0,
       "2026-12-01": 2.3,
       "2026-12-02": 5.7,
-      "2026-12-04": 2.7
+      "2026-12-04": 2.8
     },
     "overtime_by_hour": [
       70,
@@ -1150,7 +1150,7 @@
       14,
       108,
       93,
-      40,
+      41,
       50,
       29,
       72
@@ -1161,6 +1161,14 @@
     }
   },
   "commits": [
+    {
+      "sha": "fafa927",
+      "message": "View-only mode for every account except the editor",
+      "author": "junyoungjang976",
+      "date": "2026-12-04T11:46:27Z",
+      "url": "https://github.com/junyoungjang976/travel-manager/commit/fafa9275c490d4f0d827d9a5aaecd39908fbb064",
+      "repo": "travel-manager"
+    },
     {
       "sha": "50f8eff",
       "message": "End time picker starts after the start time",
@@ -2752,14 +2760,6 @@
       "date": "2026-11-24T05:19:19Z",
       "url": "https://github.com/busungtk/busungtk-asms/commit/1fcfb32d902c6b7436d43df6fdf50a243422c921",
       "repo": "busungtk-asms"
-    },
-    {
-      "sha": "c454be2",
-      "message": "docs: 사례 발행 설명서 — 동아이엔지 ct2609222 대수 바로잡음 기록",
-      "author": "junyoungjang976",
-      "date": "2026-11-24T04:31:30Z",
-      "url": "https://github.com/junyoungjang976/claude-dotfiles/commit/c454be2e5dc70e6561fe28abc5b70c5591af3165",
-      "repo": "claude-dotfiles"
     }
   ],
   "pull_requests": [
