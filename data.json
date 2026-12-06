@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T04:52:15.499015Z",
+  "updated_at": "2026-12-06T04:28:19.236666Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -62,9 +62,16 @@
     "total_commits": 1217,
     "total_prs": 11,
     "total_issues": 7,
-    "active_days": 72
+    "active_days": 73
   },
   "daily": {
+    "2026-12-06": {
+      "commits": 4,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-04": {
       "commits": 13,
       "prs_opened": 0,
@@ -220,7 +227,7 @@
       "issues_closed": 0
     },
     "2026-11-12": {
-      "commits": 18,
+      "commits": 17,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -528,7 +535,7 @@
       "issues_closed": 0
     },
     "2026-09-07": {
-      "commits": 33,
+      "commits": 30,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -572,22 +579,22 @@
   },
   "overtime": {
     "total_commits": 1217,
-    "overtime_commits": 697,
-    "regular_commits": 520,
-    "overtime_rate": 57.3,
-    "weekend_commits": 245,
+    "overtime_commits": 701,
+    "regular_commits": 516,
+    "overtime_rate": 57.6,
+    "weekend_commits": 249,
     "late_night_commits": 393,
-    "total_hours": 754.1,
-    "regular_hours": 325.7,
-    "overtime_hours": 428.4,
-    "overtime_hour_rate": 56.8,
+    "total_hours": 752.9,
+    "regular_hours": 324.0,
+    "overtime_hours": 428.9,
+    "overtime_hour_rate": 57.0,
     "daily_hours": {
       "2026-09-07": {
-        "regular_hours": 5.3,
+        "regular_hours": 3.6,
         "overtime_hours": 5.5,
-        "total_hours": 10.8,
+        "total_hours": 9.1,
         "is_weekend": false,
-        "commits": 33
+        "commits": 30
       },
       "2026-09-08": {
         "regular_hours": 8.8,
@@ -909,7 +916,7 @@
         "overtime_hours": 2.3,
         "total_hours": 8.4,
         "is_weekend": false,
-        "commits": 18
+        "commits": 17
       },
       "2026-11-13": {
         "regular_hours": 6.7,
@@ -1064,6 +1071,13 @@
         "total_hours": 10.2,
         "is_weekend": false,
         "commits": 13
+      },
+      "2026-12-06": {
+        "regular_hours": 0,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
+        "is_weekend": true,
+        "commits": 4
       }
     },
     "overtime_by_date": {
@@ -1127,7 +1141,8 @@
       "2026-11-30": 2.0,
       "2026-12-01": 2.3,
       "2026-12-02": 5.7,
-      "2026-12-04": 2.8
+      "2026-12-04": 2.8,
+      "2026-12-06": 0.5
     },
     "overtime_by_hour": [
       70,
@@ -1143,7 +1158,7 @@
       6,
       10,
       19,
-      6,
+      10,
       2,
       12,
       2,
@@ -1161,6 +1176,38 @@
     }
   },
   "commits": [
+    {
+      "sha": "11be2d0",
+      "message": "fix: 옷 사진 한 장이 '올리는 중' 인 채 영영 안 올라가던 것",
+      "author": "Claude",
+      "date": "2026-12-06T04:13:03Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/11be2d0d1884679b4fc970ff47d291c9d02674eb",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "6eaf2d4",
+      "message": "docs: 설계 정본 17절에 그리기 판 조작 · 단자 자리 · 2극을 적음",
+      "author": "junyoungjang976",
+      "date": "2026-12-06T04:10:19Z",
+      "url": "https://github.com/busungtk/busungtk-training/commit/6eaf2d43d0d6f4de9a2873652100e0aae32560ce",
+      "repo": "busungtk-training"
+    },
+    {
+      "sha": "498f10e",
+      "message": "feat: 그리기 판을 도구 단추 없이 바로 그리게",
+      "author": "junyoungjang976",
+      "date": "2026-12-06T04:10:19Z",
+      "url": "https://github.com/busungtk/busungtk-training/commit/498f10e35db7c3a71263e0849a813f7fc6d248c8",
+      "repo": "busungtk-training"
+    },
+    {
+      "sha": "b50f68b",
+      "message": "feat: 단상 그림 R · N 단자를 위쪽 양끝으로, 누전차단기는 2극으로 채점",
+      "author": "junyoungjang976",
+      "date": "2026-12-06T04:10:19Z",
+      "url": "https://github.com/busungtk/busungtk-training/commit/b50f68b367e4998a8ce3333c4199517ef38efd26",
+      "repo": "busungtk-training"
+    },
     {
       "sha": "fafa927",
       "message": "View-only mode for every account except the editor",
@@ -2728,38 +2775,6 @@
       "date": "2026-11-24T05:28:22Z",
       "url": "https://github.com/busungtk/busungtk-sales-pipeline/commit/fa74116624ca25e74ae9c4a0655a624f5a9f8e97",
       "repo": "busungtk-sales-pipeline"
-    },
-    {
-      "sha": "d96330d",
-      "message": "docs: B2B 첫 장 제안 1~7판 · 승인용 소개서 (11-18)",
-      "author": "junyoungjang976",
-      "date": "2026-11-24T05:28:17Z",
-      "url": "https://github.com/busungtk/busungtk-sales-pipeline/commit/d96330d24ebf5d3fc9bededdf9f832ebdf53041a",
-      "repo": "busungtk-sales-pipeline"
-    },
-    {
-      "sha": "2655d6c",
-      "message": "fix(warehouse): 자리 바꾸기 검수 반영 — 휴대폰 격자 넘침·도면 뜀·확인 문구·오류 문구",
-      "author": "junyoungjang976",
-      "date": "2026-11-24T05:27:05Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/2655d6c6e3e3acbd17b440b9f53cff989a434760",
-      "repo": "busungtk-asms"
-    },
-    {
-      "sha": "48ef387",
-      "message": "feat(warehouse): 칸을 끌어서 자리 바꾸기 + 7열 선반을 굴림 없이 한눈에",
-      "author": "junyoungjang976",
-      "date": "2026-11-24T05:19:20Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/48ef38792477b1bcc4de076f07ac5316fc2a1eee",
-      "repo": "busungtk-asms"
-    },
-    {
-      "sha": "1fcfb32",
-      "message": "chore(db): 자재창고 칸 자리 바꾸기 함수 asms_wh_swap_bins — 운영 적용 기록",
-      "author": "junyoungjang976",
-      "date": "2026-11-24T05:19:19Z",
-      "url": "https://github.com/busungtk/busungtk-asms/commit/1fcfb32d902c6b7436d43df6fdf50a243422c921",
-      "repo": "busungtk-asms"
     }
   ],
   "pull_requests": [
