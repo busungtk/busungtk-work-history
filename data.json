@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:28:19.236666Z",
+  "updated_at": "2026-12-07T04:49:12.522090Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,17 +59,17 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1217,
+    "total_commits": 1184,
     "total_prs": 11,
-    "total_issues": 7,
-    "active_days": 73
+    "total_issues": 8,
+    "active_days": 72
   },
   "daily": {
     "2026-12-06": {
-      "commits": 4,
+      "commits": 5,
       "prs_opened": 0,
       "prs_merged": 0,
-      "issues_opened": 0,
+      "issues_opened": 1,
       "issues_closed": 0
     },
     "2026-12-04": {
@@ -248,7 +248,7 @@
       "issues_closed": 0
     },
     "2026-11-09": {
-      "commits": 50,
+      "commits": 49,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -528,14 +528,7 @@
       "issues_closed": 0
     },
     "2026-09-08": {
-      "commits": 21,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
-    "2026-09-07": {
-      "commits": 30,
+      "commits": 18,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -578,30 +571,23 @@
     }
   },
   "overtime": {
-    "total_commits": 1217,
-    "overtime_commits": 701,
-    "regular_commits": 516,
-    "overtime_rate": 57.6,
-    "weekend_commits": 249,
-    "late_night_commits": 393,
-    "total_hours": 752.9,
-    "regular_hours": 324.0,
-    "overtime_hours": 428.9,
-    "overtime_hour_rate": 57.0,
+    "total_commits": 1184,
+    "overtime_commits": 683,
+    "regular_commits": 501,
+    "overtime_rate": 57.7,
+    "weekend_commits": 250,
+    "late_night_commits": 375,
+    "total_hours": 739.5,
+    "regular_hours": 311.6,
+    "overtime_hours": 427.9,
+    "overtime_hour_rate": 57.9,
     "daily_hours": {
-      "2026-09-07": {
-        "regular_hours": 3.6,
-        "overtime_hours": 5.5,
-        "total_hours": 9.1,
-        "is_weekend": false,
-        "commits": 30
-      },
       "2026-09-08": {
-        "regular_hours": 8.8,
-        "overtime_hours": 5.7,
-        "total_hours": 14.5,
+        "regular_hours": 0,
+        "overtime_hours": 5.3,
+        "total_hours": 5.3,
         "is_weekend": false,
-        "commits": 11
+        "commits": 8
       },
       "2026-09-09": {
         "regular_hours": 9,
@@ -895,7 +881,7 @@
         "overtime_hours": 2.0,
         "total_hours": 6.2,
         "is_weekend": false,
-        "commits": 50
+        "commits": 49
       },
       "2026-11-10": {
         "regular_hours": 6.1,
@@ -1074,15 +1060,14 @@
       },
       "2026-12-06": {
         "regular_hours": 0,
-        "overtime_hours": 0.5,
-        "total_hours": 0.5,
+        "overtime_hours": 5.4,
+        "total_hours": 5.4,
         "is_weekend": true,
-        "commits": 4
+        "commits": 5
       }
     },
     "overtime_by_date": {
-      "2026-09-07": 5.5,
-      "2026-09-08": 5.7,
+      "2026-09-08": 5.3,
       "2026-09-09": 12.2,
       "2026-09-12": 4.3,
       "2026-09-13": 22.7,
@@ -1142,7 +1127,7 @@
       "2026-12-01": 2.3,
       "2026-12-02": 5.7,
       "2026-12-04": 2.8,
-      "2026-12-06": 0.5
+      "2026-12-06": 5.4
     },
     "overtime_by_hour": [
       70,
@@ -1163,12 +1148,12 @@
       12,
       2,
       14,
-      108,
+      109,
       93,
-      41,
-      50,
-      29,
-      72
+      39,
+      38,
+      28,
+      68
     ],
     "work_hours": {
       "start": 9,
@@ -1176,6 +1161,14 @@
     }
   },
   "commits": [
+    {
+      "sha": "776bd60",
+      "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-06T09:31:45Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/776bd6079ad3b3460a3fb11e35ae075c6cc80ec2",
+      "repo": "busungtk-landing"
+    },
     {
       "sha": "11be2d0",
       "message": "fix: 옷 사진 한 장이 '올리는 중' 인 채 영영 안 올라가던 것",
@@ -2767,14 +2760,6 @@
       "date": "2026-11-24T05:28:26Z",
       "url": "https://github.com/busungtk/busungtk-sales-pipeline/commit/832cb2b3d90212ee68b64264cf50eee5f8de05fd",
       "repo": "busungtk-sales-pipeline"
-    },
-    {
-      "sha": "fa74116",
-      "message": "docs: 기업용 제안서 8~15판 (11-18~11-23)",
-      "author": "junyoungjang976",
-      "date": "2026-11-24T05:28:22Z",
-      "url": "https://github.com/busungtk/busungtk-sales-pipeline/commit/fa74116624ca25e74ae9c4a0655a624f5a9f8e97",
-      "repo": "busungtk-sales-pipeline"
     }
   ],
   "pull_requests": [
@@ -2901,6 +2886,21 @@
     }
   ],
   "issues": [
+    {
+      "number": 19,
+      "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-12-06",
+      "state": "open",
+      "author": "github-actions[bot]",
+      "created_at": "2026-12-06T05:01:05Z",
+      "updated_at": "2026-12-06T05:01:05Z",
+      "closed_at": null,
+      "labels": [
+        "seo",
+        "bot-generated"
+      ],
+      "url": "https://github.com/busungtk/busungtk-landing/issues/19",
+      "repo": "busungtk-landing"
+    },
     {
       "number": 18,
       "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-11-29",
