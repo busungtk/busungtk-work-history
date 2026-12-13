@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:37:28.310200Z",
+  "updated_at": "2026-12-13T10:27:06.752303Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,12 +59,19 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1169,
+    "total_commits": 1071,
     "total_prs": 11,
     "total_issues": 8,
-    "active_days": 73
+    "active_days": 74
   },
   "daily": {
+    "2026-12-13": {
+      "commits": 1,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-11": {
       "commits": 46,
       "prs_opened": 0,
@@ -220,7 +227,7 @@
       "issues_closed": 0
     },
     "2026-11-18": {
-      "commits": 20,
+      "commits": 19,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -528,14 +535,14 @@
       "issues_closed": 0
     },
     "2026-09-14": {
-      "commits": 74,
+      "commits": 8,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0
     },
     "2026-09-13": {
-      "commits": 32,
+      "commits": 0,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 1,
@@ -578,30 +585,23 @@
     }
   },
   "overtime": {
-    "total_commits": 1169,
-    "overtime_commits": 650,
-    "regular_commits": 519,
-    "overtime_rate": 55.6,
-    "weekend_commits": 219,
-    "late_night_commits": 366,
-    "total_hours": 720.6,
-    "regular_hours": 320.8,
-    "overtime_hours": 399.8,
-    "overtime_hour_rate": 55.5,
+    "total_commits": 1071,
+    "overtime_commits": 601,
+    "regular_commits": 470,
+    "overtime_rate": 56.1,
+    "weekend_commits": 216,
+    "late_night_commits": 344,
+    "total_hours": 698.0,
+    "regular_hours": 311.8,
+    "overtime_hours": 386.2,
+    "overtime_hour_rate": 55.3,
     "daily_hours": {
-      "2026-09-13": {
-        "regular_hours": 0,
-        "overtime_hours": 1.5,
-        "total_hours": 1.5,
-        "is_weekend": true,
-        "commits": 4
-      },
       "2026-09-14": {
-        "regular_hours": 9,
-        "overtime_hours": 13.1,
-        "total_hours": 22.1,
+        "regular_hours": 0,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
         "is_weekend": false,
-        "commits": 95
+        "commits": 1
       },
       "2026-09-15": {
         "regular_hours": 9,
@@ -916,7 +916,7 @@
         "overtime_hours": 9.8,
         "total_hours": 18.8,
         "is_weekend": false,
-        "commits": 19
+        "commits": 18
       },
       "2026-11-19": {
         "regular_hours": 9,
@@ -1078,11 +1078,17 @@
         "total_hours": 0.5,
         "is_weekend": true,
         "commits": 4
+      },
+      "2026-12-13": {
+        "regular_hours": 0,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
+        "is_weekend": true,
+        "commits": 1
       }
     },
     "overtime_by_date": {
-      "2026-09-13": 1.5,
-      "2026-09-14": 13.1,
+      "2026-09-14": 0.5,
       "2026-09-15": 13.1,
       "2026-09-16": 4.4,
       "2026-09-17": 4.8,
@@ -1142,33 +1148,34 @@
       "2026-12-09": 2.3,
       "2026-12-10": 4.5,
       "2026-12-11": 13.0,
-      "2026-12-12": 0.5
+      "2026-12-12": 0.5,
+      "2026-12-13": 0.5
     },
     "overtime_by_hour": [
-      71,
-      60,
-      31,
+      68,
+      45,
+      25,
       21,
       11,
       1,
       0,
-      4,
+      0,
       11,
       4,
       6,
       10,
-      14,
+      15,
       10,
       2,
       12,
       2,
       14,
-      104,
-      87,
+      92,
+      81,
       37,
       42,
-      33,
-      63
+      32,
+      60
     ],
     "work_hours": {
       "start": 9,
@@ -1176,6 +1183,14 @@
     }
   },
   "commits": [
+    {
+      "sha": "db317df",
+      "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-13T03:31:22Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/db317dfcb400a26c1be89125980dcd3806ce1a0b",
+      "repo": "busungtk-landing"
+    },
     {
       "sha": "1f3bf75",
       "message": "chore: 사이트맵 수정일을 바닥글 고친 14장에 맞춤",
@@ -2766,14 +2781,6 @@
       "author": "junyoungjang976",
       "date": "2026-11-30T08:47:45Z",
       "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/011280bad5d6f5f4398cf642382f8e3cfca99248",
-      "repo": "busungtk-kitchen-consulting"
-    },
-    {
-      "sha": "93aabd6",
-      "message": "merge: master(단계 줄 검수 수정 d06c49e · 인수인계 §30)를 심볼 작업 브랜치로",
-      "author": "junyoungjang976",
-      "date": "2026-11-30T06:05:34Z",
-      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/93aabd670b61807bdc8d1c4962d98ede6e7ab18c",
       "repo": "busungtk-kitchen-consulting"
     }
   ],
