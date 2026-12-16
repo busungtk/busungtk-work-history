@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:13:19.431478Z",
+  "updated_at": "2026-12-16T10:24:37.628167Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,12 +59,19 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1096,
-    "total_prs": 11,
+    "total_commits": 1097,
+    "total_prs": 10,
     "total_issues": 9,
-    "active_days": 73
+    "active_days": 74
   },
   "daily": {
+    "2026-12-16": {
+      "commits": 10,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 4
+    },
     "2026-12-15": {
       "commits": 17,
       "prs_opened": 0,
@@ -143,14 +150,14 @@
       "issues_closed": 0
     },
     "2026-12-02": {
-      "commits": 6,
+      "commits": 5,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0
     },
     "2026-12-01": {
-      "commits": 35,
+      "commits": 34,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -164,21 +171,21 @@
       "issues_closed": 0
     },
     "2026-11-29": {
-      "commits": 18,
+      "commits": 16,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 1,
       "issues_closed": 0
     },
     "2026-11-28": {
-      "commits": 24,
+      "commits": 22,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0
     },
     "2026-11-27": {
-      "commits": 28,
+      "commits": 27,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -528,9 +535,9 @@
       "issues_closed": 0
     },
     "2026-09-17": {
-      "commits": 12,
-      "prs_opened": 1,
-      "prs_merged": 1,
+      "commits": 10,
+      "prs_opened": 0,
+      "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0
     },
@@ -578,23 +585,23 @@
     }
   },
   "overtime": {
-    "total_commits": 1096,
-    "overtime_commits": 611,
-    "regular_commits": 485,
-    "overtime_rate": 55.7,
-    "weekend_commits": 216,
-    "late_night_commits": 364,
-    "total_hours": 677.4,
+    "total_commits": 1097,
+    "overtime_commits": 605,
+    "regular_commits": 492,
+    "overtime_rate": 55.2,
+    "weekend_commits": 211,
+    "late_night_commits": 361,
+    "total_hours": 663.8,
     "regular_hours": 304.1,
-    "overtime_hours": 373.3,
-    "overtime_hour_rate": 55.1,
+    "overtime_hours": 359.7,
+    "overtime_hour_rate": 54.2,
     "daily_hours": {
       "2026-09-17": {
         "regular_hours": 0,
-        "overtime_hours": 4.8,
-        "total_hours": 4.8,
+        "overtime_hours": 2.5,
+        "total_hours": 2.5,
         "is_weekend": false,
-        "commits": 12
+        "commits": 10
       },
       "2026-09-18": {
         "regular_hours": 8.3,
@@ -948,17 +955,17 @@
       },
       "2026-11-28": {
         "regular_hours": 0,
-        "overtime_hours": 20.0,
-        "total_hours": 20.0,
+        "overtime_hours": 12.3,
+        "total_hours": 12.3,
         "is_weekend": true,
-        "commits": 22
+        "commits": 19
       },
       "2026-11-29": {
         "regular_hours": 0,
-        "overtime_hours": 18.1,
-        "total_hours": 18.1,
+        "overtime_hours": 14.5,
+        "total_hours": 14.5,
         "is_weekend": true,
-        "commits": 21
+        "commits": 19
       },
       "2026-11-30": {
         "regular_hours": 7.4,
@@ -972,14 +979,14 @@
         "overtime_hours": 2.3,
         "total_hours": 11.1,
         "is_weekend": false,
-        "commits": 35
+        "commits": 34
       },
       "2026-12-02": {
-        "regular_hours": 5.5,
-        "overtime_hours": 5.7,
-        "total_hours": 11.2,
+        "regular_hours": 0,
+        "overtime_hours": 5.2,
+        "total_hours": 5.2,
         "is_weekend": false,
-        "commits": 6
+        "commits": 5
       },
       "2026-12-03": {
         "regular_hours": 5.7,
@@ -1064,10 +1071,17 @@
         "total_hours": 10.3,
         "is_weekend": false,
         "commits": 17
+      },
+      "2026-12-16": {
+        "regular_hours": 5.5,
+        "overtime_hours": 0.5,
+        "total_hours": 6.0,
+        "is_weekend": false,
+        "commits": 10
       }
     },
     "overtime_by_date": {
-      "2026-09-17": 4.8,
+      "2026-09-17": 2.5,
       "2026-09-18": 1.6,
       "2026-09-20": 0.5,
       "2026-09-21": 1.7,
@@ -1112,11 +1126,11 @@
       "2026-11-25": 2.0,
       "2026-11-26": 0.1,
       "2026-11-27": 5.8,
-      "2026-11-28": 20.0,
-      "2026-11-29": 18.1,
+      "2026-11-28": 12.3,
+      "2026-11-29": 14.5,
       "2026-11-30": 2.0,
       "2026-12-01": 2.3,
-      "2026-12-02": 5.7,
+      "2026-12-02": 5.2,
       "2026-12-04": 2.8,
       "2026-12-06": 5.4,
       "2026-12-08": 0.5,
@@ -1126,12 +1140,13 @@
       "2026-12-12": 3.5,
       "2026-12-13": 0.5,
       "2026-12-14": 5.3,
-      "2026-12-15": 4.8
+      "2026-12-15": 4.8,
+      "2026-12-16": 0.5
     },
     "overtime_by_hour": [
       68,
       42,
-      18,
+      17,
       25,
       0,
       1,
@@ -1141,14 +1156,14 @@
       4,
       6,
       7,
-      11,
+      9,
       11,
       3,
       22,
       2,
       14,
-      89,
-      83,
+      87,
+      82,
       32,
       40,
       44,
@@ -1160,6 +1175,86 @@
     }
   },
   "commits": [
+    {
+      "sha": "ba9e909",
+      "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T09:31:44Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/ba9e909a8ceb23c797449c10b50ad953c781287c",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "e102a05",
+      "message": "fix: 주간 SEO 검사가 옛 주소(busungtk.com) 이동 규칙을 우리 도메인에도 적용해 4주째 헛실패하던 것 — 조건(has·missing)이 붙은 규칙은 busungt",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T05:11:35Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/e102a05b61e2e8898133fd72184e0700ead25800",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "c98a570",
+      "message": "chore: 사이트맵 날짜 맞춤 (견적 대조 소개)",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T04:06:22Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/c98a570c6bbce218c32e61dc8ab5c4fcca413620",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "5c76a2e",
+      "message": "feat: 관리 화면 「견적 대조」 탭 — 방문→올림→결과→가견적 단계별 숫자·주별·들어온 길",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T04:06:15Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/5c76a2e03cb077a555cad2fe25339ff403db8ebd",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "919edc7",
+      "message": "feat: 견적 대조 올리기 화면에 자체 방문 기록·화면 번호 6종, 소개 단추 이름표 정리",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T04:06:14Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/919edc74a45d80ebe3ff20e28f98522e0e0b16f4",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "22c4aa8",
+      "message": "feat(admin): 새 리드 연락 여부를 CRM 기록까지 보고 표시 — 상담 내역을 입력한 건은 연락완료(12-16 사장님)",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T03:42:56Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/22c4aa8644a17f263a693117d603f31a0a02b598",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "629bd2d",
+      "message": "fix(scripts): 크론 PowerShell 출력 UTF-8 고정 (한글 깨짐으로 결과 미인식)",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T03:40:30Z",
+      "url": "https://github.com/junyoungjang976/claude-dotfiles/commit/629bd2d66f801c362703fb4861a749d7069fade6",
+      "repo": "claude-dotfiles"
+    },
+    {
+      "sha": "b84d0e5",
+      "message": "fix(ko-lint): 장비-리서치 콘텐츠 HTML 은 카피 모드로 검사",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T03:40:30Z",
+      "url": "https://github.com/junyoungjang976/claude-dotfiles/commit/b84d0e5f0b9f3d321524016db398e5d839731cf9",
+      "repo": "claude-dotfiles"
+    },
+    {
+      "sha": "620cbec",
+      "message": "feat(hooks): 마케팅·이름 짓기 요청에 카피 자산 목록 자동 첨부 (marketing-brief)",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T03:40:30Z",
+      "url": "https://github.com/junyoungjang976/claude-dotfiles/commit/620cbec2bdfff14d23cd17bbe2728f3255ae3a1c",
+      "repo": "claude-dotfiles"
+    },
+    {
+      "sha": "3f8c929",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T03:32:46Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/3f8c9291b53154d2870517c9e30898ae0e262e96",
+      "repo": "busungtk-landing"
+    },
     {
       "sha": "85ea886",
       "message": "chore: 문서 커밋으로 취소된 배포를 다시 띄움",
@@ -2679,86 +2774,6 @@
       "date": "2026-12-04T02:24:09Z",
       "url": "https://github.com/busungtk/busungtk-daily-report/commit/65729e94b414b1b5ce5c9c0e17f31eb5376c0814",
       "repo": "busungtk-daily-report"
-    },
-    {
-      "sha": "f546be7",
-      "message": "feat: 일정·배차에 「개발 이력」 화면 — 2026-02부터 고친 것 95건을 달별로",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T02:24:09Z",
-      "url": "https://github.com/busungtk/busungtk-daily-report/commit/f546be71d1187ad73a5cf7d30d872268858086a5",
-      "repo": "busungtk-daily-report"
-    },
-    {
-      "sha": "b15730e",
-      "message": "feat: 휴가 등록·수정 창에서 휴가 표시의 바탕색·글씨색을 고른다",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T02:12:15Z",
-      "url": "https://github.com/busungtk/busungtk-daily-report/commit/b15730eb52fa803ab6b9718e18fd308cf4b38c31",
-      "repo": "busungtk-daily-report"
-    },
-    {
-      "sha": "c409bdb",
-      "message": "chore: 휴가 표에 표시 색 칸 2개(bg_color·text_color) — 사장님이 SQL Editor 에서 실행 완료",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T02:12:15Z",
-      "url": "https://github.com/busungtk/busungtk-daily-report/commit/c409bdb291d3bbd2c352cb75584bad567ec57cb7",
-      "repo": "busungtk-daily-report"
-    },
-    {
-      "sha": "8ac7f25",
-      "message": "fix(naver-copy): 노출 적은 그룹도 도전이 막히지 않게 — 노출 200 미만은 맨 뒤 후보(오래된 것부터), 카드는 이번에 실제로 끈 것만 '끄고 지움'으로 셈 (재검",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T01:41:43Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/8ac7f259d82a91bec238a107043d33405cae2050",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "27e53f5",
-      "message": "fix(naver-copy): 자리 비우기 보완 — 제안이 지목한 교체 대상부터, 노출 200 미만은 안 지움, 카드에 '켜져 있던 소재를 끄고 지움' 따로 셈 (독립 검수 반영)",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T01:38:58Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/27e53f552a2cdd1843616bee23a9807aad8e8353",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "dace84a",
-      "message": "feat(naver-copy): 한도 찬 그룹은 켜진 소재 중 클릭률 최하를 끄고 지운 뒤 새 소재 도전 (사장님 12-04 「기존 소재를 끄고 지우고 새 소재로 도전」)",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T01:37:52Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/dace84a808e75fda85b0188f7e44b6e5accc5ef4",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "2fe74cb",
-      "message": "docs: 설계 정본에 기초 과제 답 · 해설 보기를 적음",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T01:37:32Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/2fe74cbe27976f17c904661de1745c4b5180e70a",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "e06d4c0",
-      "message": "feat: 기초 과제에 「답 · 해설 보기」 단추",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T01:37:32Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/e06d4c0e23ee66420aa723c7d67cb1e19be734cd",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "ee147d4",
-      "message": "feat: 사다리를 그림으로 옮길 때 부품 간격을 띄우는 선택지",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T01:37:31Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/ee147d461730cef85b4f3715156ffb2a5dda97d5",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "9300388",
-      "message": "feat: 기초 과제 8개에 모범 답과 해설 자료",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T01:37:31Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/930038838045f7e50366c8a9fa1e1c1b1007be5f",
-      "repo": "busungtk-training"
     }
   ],
   "pull_requests": [
@@ -2871,28 +2886,17 @@
       "merged_at": null,
       "url": "https://github.com/junyoungjang976/every-job-instagram/pull/1",
       "repo": "every-job-instagram"
-    },
-    {
-      "number": 1,
-      "title": "fix: 눌러도 아무 일이 없던 버튼 두 개 (SC#4) + 문의 삭제 마이그레이션 (SC#3, 미적용)",
-      "state": "closed",
-      "author": "junyoungjang976",
-      "created_at": "2026-09-17T07:26:47Z",
-      "updated_at": "2026-09-17T07:29:17Z",
-      "merged_at": "2026-09-17T07:29:17Z",
-      "url": "https://github.com/busungtk/busungtk-sales-crm/pull/1",
-      "repo": "busungtk-sales-crm"
     }
   ],
   "issues": [
     {
       "number": 20,
       "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-12-13",
-      "state": "open",
+      "state": "closed",
       "author": "github-actions[bot]",
       "created_at": "2026-12-13T10:58:27Z",
-      "updated_at": "2026-12-13T10:58:27Z",
-      "closed_at": null,
+      "updated_at": "2026-12-16T05:13:45Z",
+      "closed_at": "2026-12-16T05:13:45Z",
       "labels": [
         "seo",
         "bot-generated"
@@ -2903,11 +2907,11 @@
     {
       "number": 19,
       "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-12-06",
-      "state": "open",
+      "state": "closed",
       "author": "github-actions[bot]",
       "created_at": "2026-12-06T05:01:05Z",
-      "updated_at": "2026-12-06T05:01:05Z",
-      "closed_at": null,
+      "updated_at": "2026-12-16T05:13:42Z",
+      "closed_at": "2026-12-16T05:13:42Z",
       "labels": [
         "seo",
         "bot-generated"
@@ -2918,11 +2922,11 @@
     {
       "number": 18,
       "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-11-29",
-      "state": "open",
+      "state": "closed",
       "author": "github-actions[bot]",
       "created_at": "2026-11-29T04:48:37Z",
-      "updated_at": "2026-11-29T04:48:37Z",
-      "closed_at": null,
+      "updated_at": "2026-12-16T05:13:39Z",
+      "closed_at": "2026-12-16T05:13:39Z",
       "labels": [
         "seo",
         "bot-generated"
@@ -2933,11 +2937,11 @@
     {
       "number": 17,
       "title": "[SEO] sitemap 정합성 이슈 1건 — 2026-11-22",
-      "state": "open",
+      "state": "closed",
       "author": "github-actions[bot]",
       "created_at": "2026-11-22T04:17:50Z",
-      "updated_at": "2026-11-22T04:17:50Z",
-      "closed_at": null,
+      "updated_at": "2026-12-16T05:13:37Z",
+      "closed_at": "2026-12-16T05:13:37Z",
       "labels": [
         "seo",
         "bot-generated"
