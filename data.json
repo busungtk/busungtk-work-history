@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:24:37.628167Z",
+  "updated_at": "2026-12-17T03:39:45.053692Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,14 +59,21 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1097,
-    "total_prs": 10,
+    "total_commits": 1073,
+    "total_prs": 9,
     "total_issues": 9,
-    "active_days": 74
+    "active_days": 73
   },
   "daily": {
+    "2026-12-17": {
+      "commits": 1,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-16": {
-      "commits": 10,
+      "commits": 12,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -129,7 +136,7 @@
       "issues_closed": 0
     },
     "2026-12-06": {
-      "commits": 11,
+      "commits": 10,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 1,
@@ -143,14 +150,14 @@
       "issues_closed": 0
     },
     "2026-12-03": {
-      "commits": 29,
+      "commits": 28,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0
     },
     "2026-12-02": {
-      "commits": 5,
+      "commits": 4,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -528,14 +535,7 @@
       "issues_closed": 0
     },
     "2026-09-18": {
-      "commits": 22,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
-    "2026-09-17": {
-      "commits": 10,
+      "commits": 8,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -575,40 +575,26 @@
       "prs_merged": 0,
       "issues_opened": 1,
       "issues_closed": 0
-    },
-    "2026-08-07": {
-      "commits": 0,
-      "prs_opened": 1,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
     }
   },
   "overtime": {
-    "total_commits": 1097,
-    "overtime_commits": 605,
-    "regular_commits": 492,
-    "overtime_rate": 55.2,
-    "weekend_commits": 211,
-    "late_night_commits": 361,
-    "total_hours": 663.8,
-    "regular_hours": 304.1,
-    "overtime_hours": 359.7,
+    "total_commits": 1073,
+    "overtime_commits": 595,
+    "regular_commits": 478,
+    "overtime_rate": 55.5,
+    "weekend_commits": 210,
+    "late_night_commits": 351,
+    "total_hours": 655.2,
+    "regular_hours": 300.4,
+    "overtime_hours": 354.8,
     "overtime_hour_rate": 54.2,
     "daily_hours": {
-      "2026-09-17": {
-        "regular_hours": 0,
-        "overtime_hours": 2.5,
-        "total_hours": 2.5,
-        "is_weekend": false,
-        "commits": 10
-      },
       "2026-09-18": {
-        "regular_hours": 8.3,
-        "overtime_hours": 1.6,
-        "total_hours": 9.9,
+        "regular_hours": 4.6,
+        "overtime_hours": 1.7,
+        "total_hours": 6.3,
         "is_weekend": false,
-        "commits": 22
+        "commits": 8
       },
       "2026-09-20": {
         "regular_hours": 0,
@@ -983,17 +969,17 @@
       },
       "2026-12-02": {
         "regular_hours": 0,
-        "overtime_hours": 5.2,
-        "total_hours": 5.2,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
         "is_weekend": false,
-        "commits": 5
+        "commits": 4
       },
       "2026-12-03": {
         "regular_hours": 5.7,
         "overtime_hours": 0,
         "total_hours": 5.7,
         "is_weekend": false,
-        "commits": 29
+        "commits": 28
       },
       "2026-12-04": {
         "regular_hours": 8.7,
@@ -1004,10 +990,10 @@
       },
       "2026-12-06": {
         "regular_hours": 0,
-        "overtime_hours": 5.4,
-        "total_hours": 5.4,
+        "overtime_hours": 2.4,
+        "total_hours": 2.4,
         "is_weekend": true,
-        "commits": 11
+        "commits": 10
       },
       "2026-12-07": {
         "regular_hours": 3.4,
@@ -1074,15 +1060,21 @@
       },
       "2026-12-16": {
         "regular_hours": 5.5,
-        "overtime_hours": 0.5,
-        "total_hours": 6.0,
+        "overtime_hours": 5.2,
+        "total_hours": 10.7,
         "is_weekend": false,
-        "commits": 10
+        "commits": 12
+      },
+      "2026-12-17": {
+        "regular_hours": 0.0,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
+        "is_weekend": false,
+        "commits": 1
       }
     },
     "overtime_by_date": {
-      "2026-09-17": 2.5,
-      "2026-09-18": 1.6,
+      "2026-09-18": 1.7,
       "2026-09-20": 0.5,
       "2026-09-21": 1.7,
       "2026-09-22": 1.2,
@@ -1130,9 +1122,9 @@
       "2026-11-29": 14.5,
       "2026-11-30": 2.0,
       "2026-12-01": 2.3,
-      "2026-12-02": 5.2,
+      "2026-12-02": 0.5,
       "2026-12-04": 2.8,
-      "2026-12-06": 5.4,
+      "2026-12-06": 2.4,
       "2026-12-08": 0.5,
       "2026-12-09": 2.3,
       "2026-12-10": 4.5,
@@ -1141,7 +1133,8 @@
       "2026-12-13": 0.5,
       "2026-12-14": 5.3,
       "2026-12-15": 4.8,
-      "2026-12-16": 0.5
+      "2026-12-16": 5.2,
+      "2026-12-17": 0.5
     },
     "overtime_by_hour": [
       68,
@@ -1162,12 +1155,12 @@
       22,
       2,
       14,
-      87,
+      85,
       82,
-      32,
-      40,
-      44,
-      76
+      31,
+      39,
+      41,
+      73
     ],
     "work_hours": {
       "start": 9,
@@ -1175,6 +1168,30 @@
     }
   },
   "commits": [
+    {
+      "sha": "1ed3062",
+      "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-17T03:31:46Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/1ed3062a40c63175d250c0bcfce91c3ec784deac",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "711ba41",
+      "message": "fix: 홈 글꼴 시안 — 원본 글꼴(2MB) 선언을 뺌 (검토용 lab, 운영 홈은 그대로)",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T14:14:00Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/711ba41d4ee16ed4f14fc5cfd659036a7c2ea4ce",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "290fb2b",
+      "message": "feat: 홈 글꼴·글자 크기 정리 시안 (검토용, lab) — 운영 홈은 그대로",
+      "author": "junyoungjang976",
+      "date": "2026-12-16T14:08:01Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/290fb2be1885a33220d86e1c966914bfe3e0c45e",
+      "repo": "busungtk-landing"
+    },
     {
       "sha": "ba9e909",
       "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
@@ -2624,14 +2641,6 @@
       "repo": "travel-manager"
     },
     {
-      "sha": "776bd60",
-      "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T09:31:45Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/776bd6079ad3b3460a3fb11e35ae075c6cc80ec2",
-      "repo": "busungtk-landing"
-    },
-    {
       "sha": "9260636",
       "message": "feat(threads-agent): 실행기 — run.mjs 명령, 예약 작업 실행기·등록 스크립트(등록은 아직 안 함), 쓰는 법",
       "author": "junyoungjang976",
@@ -2758,22 +2767,6 @@
       "date": "2026-12-04T02:38:08Z",
       "url": "https://github.com/busungtk/busungtk-daily-report/commit/ebd238704e61be121e360db21f689aa2cf3f263b",
       "repo": "busungtk-daily-report"
-    },
-    {
-      "sha": "e8396c6",
-      "message": "chore: 휴가 종류별 표시 색 표(dispatch_leave_type_colors) — SQL Editor 에서 적용 완료",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T02:38:07Z",
-      "url": "https://github.com/busungtk/busungtk-daily-report/commit/e8396c631a166bc9484ed49960c2075353e998d9",
-      "repo": "busungtk-daily-report"
-    },
-    {
-      "sha": "65729e9",
-      "message": "docs: 고칠 때마다 개발 이력에 한 건 보태는 규칙",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T02:24:09Z",
-      "url": "https://github.com/busungtk/busungtk-daily-report/commit/65729e94b414b1b5ce5c9c0e17f31eb5376c0814",
-      "repo": "busungtk-daily-report"
     }
   ],
   "pull_requests": [
@@ -2875,17 +2868,6 @@
       "merged_at": null,
       "url": "https://github.com/busungtk/busungtk-asms/pull/1",
       "repo": "busungtk-asms"
-    },
-    {
-      "number": 1,
-      "title": "feat(outlier-lab): 수집기 + 정적 열람 페이지 분리 구조",
-      "state": "open",
-      "author": "junyoungjang976",
-      "created_at": "2026-08-07T01:05:34Z",
-      "updated_at": "2026-09-17T16:51:56Z",
-      "merged_at": null,
-      "url": "https://github.com/junyoungjang976/every-job-instagram/pull/1",
-      "repo": "every-job-instagram"
     }
   ],
   "issues": [
