@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:39:45.053692Z",
+  "updated_at": "2026-12-18T02:53:48.143367Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,14 +59,21 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1073,
+    "total_commits": 1066,
     "total_prs": 9,
     "total_issues": 9,
-    "active_days": 73
+    "active_days": 72
   },
   "daily": {
+    "2026-12-18": {
+      "commits": 2,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-17": {
-      "commits": 1,
+      "commits": 4,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -115,14 +122,7 @@
       "issues_closed": 0
     },
     "2026-12-09": {
-      "commits": 43,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
-    "2026-12-08": {
-      "commits": 1,
+      "commits": 41,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -297,7 +297,7 @@
       "issues_closed": 0
     },
     "2026-11-12": {
-      "commits": 4,
+      "commits": 3,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -534,13 +534,6 @@
       "issues_opened": 0,
       "issues_closed": 0
     },
-    "2026-09-18": {
-      "commits": 8,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
     "2026-09-13": {
       "commits": 0,
       "prs_opened": 0,
@@ -578,24 +571,17 @@
     }
   },
   "overtime": {
-    "total_commits": 1073,
-    "overtime_commits": 595,
+    "total_commits": 1066,
+    "overtime_commits": 588,
     "regular_commits": 478,
-    "overtime_rate": 55.5,
+    "overtime_rate": 55.2,
     "weekend_commits": 210,
-    "late_night_commits": 351,
-    "total_hours": 655.2,
-    "regular_hours": 300.4,
-    "overtime_hours": 354.8,
-    "overtime_hour_rate": 54.2,
+    "late_night_commits": 344,
+    "total_hours": 654.4,
+    "regular_hours": 301.3,
+    "overtime_hours": 353.1,
+    "overtime_hour_rate": 54.0,
     "daily_hours": {
-      "2026-09-18": {
-        "regular_hours": 4.6,
-        "overtime_hours": 1.7,
-        "total_hours": 6.3,
-        "is_weekend": false,
-        "commits": 8
-      },
       "2026-09-20": {
         "regular_hours": 0,
         "overtime_hours": 0.5,
@@ -839,7 +825,7 @@
         "overtime_hours": 0.5,
         "total_hours": 0.5,
         "is_weekend": false,
-        "commits": 4
+        "commits": 3
       },
       "2026-11-13": {
         "regular_hours": 6.7,
@@ -1002,19 +988,12 @@
         "is_weekend": false,
         "commits": 6
       },
-      "2026-12-08": {
-        "regular_hours": 0.0,
-        "overtime_hours": 0.5,
-        "total_hours": 0.5,
-        "is_weekend": false,
-        "commits": 1
-      },
       "2026-12-09": {
         "regular_hours": 7.0,
         "overtime_hours": 2.3,
         "total_hours": 9.3,
         "is_weekend": false,
-        "commits": 43
+        "commits": 41
       },
       "2026-12-10": {
         "regular_hours": 6.8,
@@ -1066,15 +1045,21 @@
         "commits": 12
       },
       "2026-12-17": {
+        "regular_hours": 5.5,
+        "overtime_hours": 0.5,
+        "total_hours": 6.0,
+        "is_weekend": false,
+        "commits": 4
+      },
+      "2026-12-18": {
         "regular_hours": 0.0,
         "overtime_hours": 0.5,
         "total_hours": 0.5,
         "is_weekend": false,
-        "commits": 1
+        "commits": 2
       }
     },
     "overtime_by_date": {
-      "2026-09-18": 1.7,
       "2026-09-20": 0.5,
       "2026-09-21": 1.7,
       "2026-09-22": 1.2,
@@ -1125,7 +1110,6 @@
       "2026-12-02": 0.5,
       "2026-12-04": 2.8,
       "2026-12-06": 2.4,
-      "2026-12-08": 0.5,
       "2026-12-09": 2.3,
       "2026-12-10": 4.5,
       "2026-12-11": 13.2,
@@ -1134,7 +1118,8 @@
       "2026-12-14": 5.3,
       "2026-12-15": 4.8,
       "2026-12-16": 5.2,
-      "2026-12-17": 0.5
+      "2026-12-17": 0.5,
+      "2026-12-18": 0.5
     },
     "overtime_by_hour": [
       68,
@@ -1155,9 +1140,9 @@
       22,
       2,
       14,
-      85,
-      82,
-      31,
+      84,
+      77,
+      30,
       39,
       41,
       73
@@ -1168,6 +1153,46 @@
     }
   },
   "commits": [
+    {
+      "sha": "092d99d",
+      "message": "chore: 사이트맵 날짜 맞춤",
+      "author": "junyoungjang976",
+      "date": "2026-12-18T00:37:27Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/092d99dcfa3168e1620168e44db19e8e65b53a16",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "3d5f3b6",
+      "message": "fix: 견적서 빠진 공사 찾기 문구 「업체에 보낼 질문」 → 「계약 전에 확인할 것」",
+      "author": "junyoungjang976",
+      "date": "2026-12-18T00:37:20Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/3d5f3b66ce41a5dd93ac48df609c89236459340e",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "f6c761c",
+      "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-17T09:31:33Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/f6c761ce84d22dc4c01ba8ff4442028627a40e02",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "ea02109",
+      "message": "fix(pdf): 발주서 담당자 이름이 크롬 번역으로 바뀌어 찍히던 것 — 화면 언어를 한국어로, 번역 끄기",
+      "author": "junyoungjang976",
+      "date": "2026-12-17T08:58:01Z",
+      "url": "https://github.com/busungtk/busungtk-order-tracker/commit/ea02109995db622c2dc0d106549bd18639094843",
+      "repo": "busungtk-order-tracker"
+    },
+    {
+      "sha": "4b49c93",
+      "message": "fix: PC 코디창에서 옷 종류 줄이 잘리던 것 (여러 줄로)",
+      "author": "Claude",
+      "date": "2026-12-17T08:32:30Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/4b49c9389c94ae7576b984499748eca3d74eccd1",
+      "repo": "life-manager"
+    },
     {
       "sha": "1ed3062",
       "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
@@ -2449,22 +2474,6 @@
       "repo": "claude-dotfiles"
     },
     {
-      "sha": "3117ce9",
-      "message": "feat(lab): 홈 새 시안 2판 — 현장 사진 넘겨 보기·기록 달력·저절로 바뀌는 최근 기록, 시안 목록에 추가",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T03:05:09Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/3117ce9a2dd5d043064febb759fe7bd4cc4cbf64",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "396d093",
-      "message": "feat: 홈 새 시안 /lab/home-v2 — 현장 기록으로 짠 홈 (noindex)",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T02:58:21Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/396d093a9ec2244920e4c2714100b6296a9ced61",
-      "repo": "busungtk-landing"
-    },
-    {
       "sha": "ccf1d89",
       "message": "docs: 설계 정본 20절 — 선 한 칸 지우기 · 지우개 · 잰 결과 · 검수 뒤 고친 것",
       "author": "junyoungjang976",
@@ -2583,14 +2592,6 @@
       "date": "2026-12-09T02:02:11Z",
       "url": "https://github.com/busungtk/busungtk-training/commit/73b3aa07eea130a03b480b2faf4a00826129a8d4",
       "repo": "busungtk-training"
-    },
-    {
-      "sha": "17030b1",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-12-08T03:31:10Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/17030b12a90a07458ffcb90d362ff78568ac14c5",
-      "repo": "busungtk-landing"
     },
     {
       "sha": "5650b6d",
@@ -2751,22 +2752,6 @@
       "date": "2026-12-04T04:39:14Z",
       "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/e4b128be4de57b5731942d1d80ed3d7d71b3fee3",
       "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "2e8333e",
-      "message": "feat(naver-copy): 실험 밖 저성과 소재 끄기 규칙이 실제로 돌게 — 노출 300·그룹 나머지 합계 대비 −30%·P 0.95, 그룹당 1개(CTR 최저), 켜진 소재",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T04:39:14Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/2e8333ea996fd20045714f9127deb0c4c5ad9fcf",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "ebd2387",
-      "message": "feat: 휴가 표시 색을 종류별로 한 번에 정한다 — 한 건마다 고르던 것을 바꿈",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T02:38:08Z",
-      "url": "https://github.com/busungtk/busungtk-daily-report/commit/ebd238704e61be121e360db21f689aa2cf3f263b",
-      "repo": "busungtk-daily-report"
     }
   ],
   "pull_requests": [
