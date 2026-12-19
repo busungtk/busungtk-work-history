@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:53:48.143367Z",
+  "updated_at": "2026-12-19T02:50:20.734944Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,14 +59,14 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1066,
+    "total_commits": 1063,
     "total_prs": 9,
     "total_issues": 9,
-    "active_days": 72
+    "active_days": 69
   },
   "daily": {
     "2026-12-18": {
-      "commits": 2,
+      "commits": 15,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -122,7 +122,7 @@
       "issues_closed": 0
     },
     "2026-12-09": {
-      "commits": 41,
+      "commits": 40,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -276,7 +276,7 @@
       "issues_closed": 0
     },
     "2026-11-15": {
-      "commits": 23,
+      "commits": 21,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -284,20 +284,6 @@
     },
     "2026-11-14": {
       "commits": 2,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
-    "2026-11-13": {
-      "commits": 7,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
-    "2026-11-12": {
-      "commits": 3,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -458,7 +444,7 @@
       "issues_closed": 0
     },
     "2026-10-09": {
-      "commits": 34,
+      "commits": 32,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -527,13 +513,6 @@
       "issues_opened": 0,
       "issues_closed": 0
     },
-    "2026-09-19": {
-      "commits": 1,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
     "2026-09-13": {
       "commits": 0,
       "prs_opened": 0,
@@ -571,24 +550,17 @@
     }
   },
   "overtime": {
-    "total_commits": 1066,
-    "overtime_commits": 588,
-    "regular_commits": 478,
-    "overtime_rate": 55.2,
-    "weekend_commits": 210,
-    "late_night_commits": 344,
-    "total_hours": 654.4,
-    "regular_hours": 301.3,
-    "overtime_hours": 353.1,
-    "overtime_hour_rate": 54.0,
+    "total_commits": 1063,
+    "overtime_commits": 581,
+    "regular_commits": 482,
+    "overtime_rate": 54.7,
+    "weekend_commits": 206,
+    "late_night_commits": 339,
+    "total_hours": 655.5,
+    "regular_hours": 303.0,
+    "overtime_hours": 352.5,
+    "overtime_hour_rate": 53.8,
     "daily_hours": {
-      "2026-09-20": {
-        "regular_hours": 0,
-        "overtime_hours": 0.5,
-        "total_hours": 0.5,
-        "is_weekend": true,
-        "commits": 1
-      },
       "2026-09-21": {
         "regular_hours": 7.6,
         "overtime_hours": 1.7,
@@ -657,14 +629,14 @@
         "overtime_hours": 14.1,
         "total_hours": 23.1,
         "is_weekend": false,
-        "commits": 20
+        "commits": 19
       },
       "2026-10-10": {
         "regular_hours": 0,
         "overtime_hours": 23.9,
         "total_hours": 23.9,
         "is_weekend": true,
-        "commits": 46
+        "commits": 45
       },
       "2026-10-11": {
         "regular_hours": 0,
@@ -820,26 +792,12 @@
         "is_weekend": false,
         "commits": 5
       },
-      "2026-11-12": {
-        "regular_hours": 0,
-        "overtime_hours": 0.5,
-        "total_hours": 0.5,
-        "is_weekend": false,
-        "commits": 3
-      },
-      "2026-11-13": {
-        "regular_hours": 6.7,
-        "overtime_hours": 0.4,
-        "total_hours": 7.1,
-        "is_weekend": false,
-        "commits": 7
-      },
       "2026-11-15": {
         "regular_hours": 0,
         "overtime_hours": 23.2,
         "total_hours": 23.2,
         "is_weekend": true,
-        "commits": 12
+        "commits": 10
       },
       "2026-11-16": {
         "regular_hours": 9,
@@ -993,7 +951,7 @@
         "overtime_hours": 2.3,
         "total_hours": 9.3,
         "is_weekend": false,
-        "commits": 41
+        "commits": 40
       },
       "2026-12-10": {
         "regular_hours": 6.8,
@@ -1052,15 +1010,14 @@
         "commits": 4
       },
       "2026-12-18": {
-        "regular_hours": 0.0,
-        "overtime_hours": 0.5,
-        "total_hours": 0.5,
+        "regular_hours": 8.4,
+        "overtime_hours": 1.3,
+        "total_hours": 9.7,
         "is_weekend": false,
-        "commits": 2
+        "commits": 15
       }
     },
     "overtime_by_date": {
-      "2026-09-20": 0.5,
       "2026-09-21": 1.7,
       "2026-09-22": 1.2,
       "2026-09-23": 4.8,
@@ -1089,8 +1046,6 @@
       "2026-11-09": 2.0,
       "2026-11-10": 1.6,
       "2026-11-11": 3.3,
-      "2026-11-12": 0.5,
-      "2026-11-13": 0.4,
       "2026-11-15": 23.2,
       "2026-11-16": 10.5,
       "2026-11-17": 0.2,
@@ -1119,11 +1074,11 @@
       "2026-12-15": 4.8,
       "2026-12-16": 5.2,
       "2026-12-17": 0.5,
-      "2026-12-18": 0.5
+      "2026-12-18": 1.3
     },
     "overtime_by_hour": [
-      68,
-      42,
+      67,
+      41,
       17,
       25,
       0,
@@ -1140,12 +1095,12 @@
       22,
       2,
       14,
-      84,
-      77,
-      30,
+      82,
+      80,
+      27,
       39,
       41,
-      73
+      70
     ],
     "work_hours": {
       "start": 9,
@@ -1153,6 +1108,110 @@
     }
   },
   "commits": [
+    {
+      "sha": "96701a5",
+      "message": "자산: 가족 금액 아래에 주식 탭 합계를 보여 주고 총계에 더함",
+      "author": "Claude",
+      "date": "2026-12-18T10:21:04Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/96701a5f626fb1cfa03817b0c360bdf0e9ec2ce0",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "8cbe5ec",
+      "message": "자산: 사용 가능 현금으로 이름 바꿈. 가족에 기타와 총계",
+      "author": "Claude",
+      "date": "2026-12-18T10:16:13Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/8cbe5ecb3f6e2d69000572b2059cf1c94ff113dd",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "84a896e",
+      "message": "자산: 탭 순서를 가족, 개인, 주식으로",
+      "author": "Claude",
+      "date": "2026-12-18T10:12:01Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/84a896e8b6d0aa2901a76843ec8ee0a3e6225ed5",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "bc2afb7",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-18T09:31:24Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/bc2afb7501b18fe2a6c91762a91f831d7b7821db",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "de195be",
+      "message": "자산: 지금 잔액을 현재 잔액으로",
+      "author": "Claude",
+      "date": "2026-12-18T08:43:35Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/de195bef31b304b0de19775c2a17346e42c94f17",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "8e3716b",
+      "message": "캘린더: 모든 주를 4개가 들어가는 같은 높이로",
+      "author": "Claude",
+      "date": "2026-12-18T08:34:37Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/8e3716b7aedd6c91026566c0d7ac00e806a86a21",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "b5e7405",
+      "message": "캘린더 한 칸에 5개까지 보이게",
+      "author": "Claude",
+      "date": "2026-12-18T07:56:11Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/b5e74051fce0153d8a94237ae3ad095facd47d93",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "2a19c58",
+      "message": "캘린더 칸: 블로그, 일정과 이슈, 할 일 순서로",
+      "author": "Claude",
+      "date": "2026-12-18T07:53:22Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/2a19c58bc37511b77f0b0af95445a5122122bf23",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "5068457",
+      "message": "메뉴 이름을 월간 목표로. 블로그와 별표 항목도 날짜 순으로",
+      "author": "Claude",
+      "date": "2026-12-18T07:41:21Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/50684577361fcce8e3a104d70fb414046706aaa3",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "266662a",
+      "message": "자산: 입금은 파랑, 출금은 빨강으로",
+      "author": "Claude",
+      "date": "2026-12-18T06:52:19Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/266662aca3c52ac3c8db4ca303b9c7c81621c659",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "f6fb173",
+      "message": "자산: 다른 화면과 같은 폭으로, 오른쪽에 메모장 모양 기록. 링크로 메모 옮기기",
+      "author": "Claude",
+      "date": "2026-12-18T06:40:22Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/f6fb17365883fd16be4255687228bf34f5e4eb59",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "55456c1",
+      "message": "자산 화면: 개인, 가족, 주식 장부",
+      "author": "Claude",
+      "date": "2026-12-18T06:29:54Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/55456c1468c640f5e6e23f4492f185a1d80139d1",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "8107fe4",
+      "message": "메뉴에서 인생 그래프 숨김",
+      "author": "Claude",
+      "date": "2026-12-18T06:19:22Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/8107fe453cc9d9b9a7b890a02f4cad35080ffc78",
+      "repo": "life-manager"
+    },
     {
       "sha": "092d99d",
       "message": "chore: 사이트맵 날짜 맞춤",
@@ -2418,14 +2477,6 @@
       "repo": "busungtk-landing"
     },
     {
-      "sha": "ab31d61",
-      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T03:31:19Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/ab31d6164cf031ad2e58fe998e2ef691e95dd42b",
-      "repo": "busungtk-landing"
-    },
-    {
       "sha": "08f1fb4",
       "message": "fix: A/S 부품 맞추기 — 끝난 일 판정 좁히기(괄호 나누기·권장·추가 점검·미설치·작동x) · 은행 못 읽으면 건수 안 냄",
       "author": "junyoungjang976",
@@ -2655,102 +2706,6 @@
       "author": "junyoungjang976",
       "date": "2026-12-06T06:33:42Z",
       "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/ea799e2720e094e1485ed1088ef8f3b5cb0c7257",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "858ecc7",
-      "message": "feat(threads-agent): 답글 — 모으기·코드가 먼저 가르기·검토·달기·질문 장부 (정체·불만·지시문은 사장님께 넘김)",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T06:33:41Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/858ecc77f80b024158054d20a6af85f8a6ecf13e",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "b7ee466",
-      "message": "feat(threads-agent): 글 — 글감 고르기·기계 검사·올리기 흐름 (지어낸 경험·정체·화살표 막기, 나갔는지 모르면 다시 안 올림)",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T06:33:41Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/b7ee4666e02e9ead1bb1762da312823771ab17a0",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "c27679b",
-      "message": "feat(threads-agent): 기본 부품 — 경로·설정, 스레드 공식 API 껍질, 모드·잠금·표지 상태 (켜는 것은 사람만)",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T06:33:40Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/c27679bef7cfade42e51a2d3892366416cf2837f",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "535b1a1",
-      "message": "feat(threads-agent): 직무 설명서·설정·지시문 — 스레드 직원 「기록 담당」(그냥 직원·반말, 사장님 12-05 결정)",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T06:33:40Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/535b1a19b0ef46f567c0c73c1be47370468f2519",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "11be2d0",
-      "message": "fix: 옷 사진 한 장이 '올리는 중' 인 채 영영 안 올라가던 것",
-      "author": "Claude",
-      "date": "2026-12-06T04:13:03Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/11be2d0d1884679b4fc970ff47d291c9d02674eb",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "6eaf2d4",
-      "message": "docs: 설계 정본 17절에 그리기 판 조작 · 단자 자리 · 2극을 적음",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T04:10:19Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/6eaf2d43d0d6f4de9a2873652100e0aae32560ce",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "498f10e",
-      "message": "feat: 그리기 판을 도구 단추 없이 바로 그리게",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T04:10:19Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/498f10e35db7c3a71263e0849a813f7fc6d248c8",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "b50f68b",
-      "message": "feat: 단상 그림 R · N 단자를 위쪽 양끝으로, 누전차단기는 2극으로 채점",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T04:10:19Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/b50f68b367e4998a8ce3333c4199517ef38efd26",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "fafa927",
-      "message": "View-only mode for every account except the editor",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T11:46:27Z",
-      "url": "https://github.com/junyoungjang976/travel-manager/commit/fafa9275c490d4f0d827d9a5aaecd39908fbb064",
-      "repo": "travel-manager"
-    },
-    {
-      "sha": "50f8eff",
-      "message": "End time picker starts after the start time",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T11:43:07Z",
-      "url": "https://github.com/junyoungjang976/travel-manager/commit/50f8eff05f04b039d98a1e3b47c464409cde9adb",
-      "repo": "travel-manager"
-    },
-    {
-      "sha": "9a51af6",
-      "message": "feat(naver-ad-view): 소재 미리보기 판 — 그룹별 소재·추가제목·추가설명·이미지·서브링크를 고객이 보는 모양으로, 30일 클릭률·지난번과 달라진 것까지 (네이버 읽",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T08:17:15Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/9a51af6453bcd11fe73f0c176fd4f86f493957e5",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "e4b128b",
-      "message": "docs(naver-copy): 저성과 소재 끄기 규칙 설계 한 장 (12-04 승인)",
-      "author": "junyoungjang976",
-      "date": "2026-12-04T04:39:14Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/e4b128be4de57b5731942d1d80ed3d7d71b3fee3",
       "repo": "busungtk-marketing-v2"
     }
   ],
