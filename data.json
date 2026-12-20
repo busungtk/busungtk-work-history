@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:50:20.734944Z",
+  "updated_at": "2026-12-20T02:31:47.847275Z",
   "repos": [
     "busungtk-kitchen-consulting",
     "busungtk-landing",
@@ -59,12 +59,19 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1063,
+    "total_commits": 1064,
     "total_prs": 9,
     "total_issues": 9,
-    "active_days": 69
+    "active_days": 70
   },
   "daily": {
+    "2026-12-19": {
+      "commits": 2,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-18": {
       "commits": 15,
       "prs_opened": 0,
@@ -122,7 +129,7 @@
       "issues_closed": 0
     },
     "2026-12-09": {
-      "commits": 40,
+      "commits": 39,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -276,7 +283,7 @@
       "issues_closed": 0
     },
     "2026-11-15": {
-      "commits": 21,
+      "commits": 20,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -444,7 +451,7 @@
       "issues_closed": 0
     },
     "2026-10-09": {
-      "commits": 32,
+      "commits": 34,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -507,7 +514,7 @@
       "issues_closed": 0
     },
     "2026-09-21": {
-      "commits": 2,
+      "commits": 1,
       "prs_opened": 1,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -550,23 +557,23 @@
     }
   },
   "overtime": {
-    "total_commits": 1063,
-    "overtime_commits": 581,
-    "regular_commits": 482,
-    "overtime_rate": 54.7,
-    "weekend_commits": 206,
-    "late_night_commits": 339,
-    "total_hours": 655.5,
-    "regular_hours": 303.0,
-    "overtime_hours": 352.5,
-    "overtime_hour_rate": 53.8,
+    "total_commits": 1064,
+    "overtime_commits": 584,
+    "regular_commits": 480,
+    "overtime_rate": 54.9,
+    "weekend_commits": 208,
+    "late_night_commits": 340,
+    "total_hours": 647.7,
+    "regular_hours": 295.4,
+    "overtime_hours": 352.3,
+    "overtime_hour_rate": 54.4,
     "daily_hours": {
       "2026-09-21": {
-        "regular_hours": 7.6,
-        "overtime_hours": 1.7,
-        "total_hours": 9.3,
+        "regular_hours": 0,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
         "is_weekend": false,
-        "commits": 2
+        "commits": 1
       },
       "2026-09-22": {
         "regular_hours": 3.5,
@@ -629,14 +636,14 @@
         "overtime_hours": 14.1,
         "total_hours": 23.1,
         "is_weekend": false,
-        "commits": 19
+        "commits": 20
       },
       "2026-10-10": {
         "regular_hours": 0,
         "overtime_hours": 23.9,
         "total_hours": 23.9,
         "is_weekend": true,
-        "commits": 45
+        "commits": 46
       },
       "2026-10-11": {
         "regular_hours": 0,
@@ -797,7 +804,7 @@
         "overtime_hours": 23.2,
         "total_hours": 23.2,
         "is_weekend": true,
-        "commits": 10
+        "commits": 9
       },
       "2026-11-16": {
         "regular_hours": 9,
@@ -951,7 +958,7 @@
         "overtime_hours": 2.3,
         "total_hours": 9.3,
         "is_weekend": false,
-        "commits": 40
+        "commits": 39
       },
       "2026-12-10": {
         "regular_hours": 6.8,
@@ -1015,10 +1022,24 @@
         "total_hours": 9.7,
         "is_weekend": false,
         "commits": 15
+      },
+      "2026-12-19": {
+        "regular_hours": 0,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
+        "is_weekend": true,
+        "commits": 1
+      },
+      "2026-12-20": {
+        "regular_hours": 0,
+        "overtime_hours": 0.5,
+        "total_hours": 0.5,
+        "is_weekend": true,
+        "commits": 1
       }
     },
     "overtime_by_date": {
-      "2026-09-21": 1.7,
+      "2026-09-21": 0.5,
       "2026-09-22": 1.2,
       "2026-09-23": 4.8,
       "2026-09-24": 0.5,
@@ -1074,17 +1095,19 @@
       "2026-12-15": 4.8,
       "2026-12-16": 5.2,
       "2026-12-17": 0.5,
-      "2026-12-18": 1.3
+      "2026-12-18": 1.3,
+      "2026-12-19": 0.5,
+      "2026-12-20": 0.5
     },
     "overtime_by_hour": [
-      67,
+      68,
       41,
       17,
       25,
       0,
       1,
       0,
-      0,
+      1,
       13,
       4,
       6,
@@ -1095,7 +1118,7 @@
       22,
       2,
       14,
-      82,
+      83,
       80,
       27,
       39,
@@ -1108,6 +1131,22 @@
     }
   },
   "commits": [
+    {
+      "sha": "01a4260",
+      "message": "누끼: 옷 둘레에 손으로 선을 그려 올리면 그 선 안쪽만 딴다",
+      "author": "Claude",
+      "date": "2026-12-19T22:49:23Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/01a42604b75da110b44d7c0820ab04791b637fd3",
+      "repo": "life-manager"
+    },
+    {
+      "sha": "715df25",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-19T09:31:34Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/715df25772e8ba63d821ae2fc76a699d5aa4f6b5",
+      "repo": "busungtk-landing"
+    },
     {
       "sha": "96701a5",
       "message": "자산: 가족 금액 아래에 주식 탭 합계를 보여 주고 총계에 더함",
@@ -2557,14 +2596,6 @@
       "repo": "claude-dotfiles"
     },
     {
-      "sha": "2391444",
-      "message": "feat: 사례 페이지 소제목에 「이 부품은」「운영하시는 분께」 추가(A/S 부품 해설)",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T02:37:15Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/2391444cffcf85323d4e4c909e46b14e9e405f4d",
-      "repo": "busungtk-landing"
-    },
-    {
       "sha": "2a365bd",
       "message": "fix: 무인 회차·글 다시 쓰기가 작업 폴더에 equipment-types.json·as-notes.json 을 안 넣던 것 고침",
       "author": "junyoungjang976",
@@ -2698,14 +2729,6 @@
       "author": "junyoungjang976",
       "date": "2026-12-06T06:33:43Z",
       "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/9260636094e8f3e1c46cc22bb875244c1a220890",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "ea799e2",
-      "message": "feat(threads-agent): 성과 모으기·월요일 주간 보고·열쇠 연장",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T06:33:42Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/ea799e2720e094e1485ed1088ef8f3b5cb0c7257",
       "repo": "busungtk-marketing-v2"
     }
   ],
