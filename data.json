@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:50:42.188797Z",
+  "updated_at": "2026-12-22T04:32:42.456695Z",
   "repos": [
     "busungtk-brand-config",
     "busungtk-kitchen-consulting",
@@ -59,12 +59,26 @@
     "dance-academy-marketing"
   ],
   "summary": {
-    "total_commits": 1063,
-    "total_prs": 9,
+    "total_commits": 1065,
+    "total_prs": 8,
     "total_issues": 9,
     "active_days": 71
   },
   "daily": {
+    "2026-12-22": {
+      "commits": 7,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
+    "2026-12-21": {
+      "commits": 4,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-20": {
       "commits": 1,
       "prs_opened": 0,
@@ -136,7 +150,7 @@
       "issues_closed": 0
     },
     "2026-12-09": {
-      "commits": 38,
+      "commits": 36,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -290,7 +304,7 @@
       "issues_closed": 0
     },
     "2026-11-15": {
-      "commits": 20,
+      "commits": 19,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -430,7 +444,7 @@
       "issues_closed": 0
     },
     "2026-10-13": {
-      "commits": 28,
+      "commits": 27,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -513,20 +527,6 @@
       "issues_opened": 0,
       "issues_closed": 0
     },
-    "2026-09-22": {
-      "commits": 5,
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
-    "2026-09-21": {
-      "commits": 0,
-      "prs_opened": 1,
-      "prs_merged": 0,
-      "issues_opened": 0,
-      "issues_closed": 0
-    },
     "2026-09-13": {
       "commits": 0,
       "prs_opened": 0,
@@ -564,24 +564,17 @@
     }
   },
   "overtime": {
-    "total_commits": 1063,
-    "overtime_commits": 584,
-    "regular_commits": 479,
-    "overtime_rate": 54.9,
-    "weekend_commits": 209,
-    "late_night_commits": 339,
-    "total_hours": 651.4,
-    "regular_hours": 295.4,
-    "overtime_hours": 356.0,
-    "overtime_hour_rate": 54.7,
+    "total_commits": 1065,
+    "overtime_commits": 581,
+    "regular_commits": 484,
+    "overtime_rate": 54.6,
+    "weekend_commits": 208,
+    "late_night_commits": 336,
+    "total_hours": 654.2,
+    "regular_hours": 298.9,
+    "overtime_hours": 355.3,
+    "overtime_hour_rate": 54.3,
     "daily_hours": {
-      "2026-09-22": {
-        "regular_hours": 3.5,
-        "overtime_hours": 1.2,
-        "total_hours": 4.7,
-        "is_weekend": false,
-        "commits": 5
-      },
       "2026-09-23": {
         "regular_hours": 0.6,
         "overtime_hours": 4.8,
@@ -664,7 +657,7 @@
         "overtime_hours": 13.0,
         "total_hours": 22.0,
         "is_weekend": false,
-        "commits": 39
+        "commits": 38
       },
       "2026-10-14": {
         "regular_hours": 9,
@@ -804,7 +797,7 @@
         "overtime_hours": 23.2,
         "total_hours": 23.2,
         "is_weekend": true,
-        "commits": 9
+        "commits": 8
       },
       "2026-11-16": {
         "regular_hours": 9,
@@ -958,7 +951,7 @@
         "overtime_hours": 2.3,
         "total_hours": 9.3,
         "is_weekend": false,
-        "commits": 38
+        "commits": 36
       },
       "2026-12-10": {
         "regular_hours": 6.8,
@@ -1036,10 +1029,23 @@
         "total_hours": 4.7,
         "is_weekend": true,
         "commits": 2
+      },
+      "2026-12-21": {
+        "regular_hours": 5.6,
+        "overtime_hours": 0.5,
+        "total_hours": 6.1,
+        "is_weekend": false,
+        "commits": 4
+      },
+      "2026-12-22": {
+        "regular_hours": 1.4,
+        "overtime_hours": 0,
+        "total_hours": 1.4,
+        "is_weekend": false,
+        "commits": 7
       }
     },
     "overtime_by_date": {
-      "2026-09-22": 1.2,
       "2026-09-23": 4.8,
       "2026-09-24": 0.5,
       "2026-09-29": 5.0,
@@ -1096,7 +1102,8 @@
       "2026-12-17": 0.5,
       "2026-12-18": 1.3,
       "2026-12-19": 0.5,
-      "2026-12-20": 4.7
+      "2026-12-20": 4.7,
+      "2026-12-21": 0.5
     },
     "overtime_by_hour": [
       68,
@@ -1117,12 +1124,12 @@
       22,
       2,
       14,
-      83,
-      79,
+      84,
+      77,
       27,
-      39,
+      38,
       41,
-      70
+      69
     ],
     "work_hours": {
       "start": 9,
@@ -1130,6 +1137,94 @@
     }
   },
   "commits": [
+    {
+      "sha": "bf36d37",
+      "message": "feat: 홈페이지 사례 1건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-22T03:31:43Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/bf36d378f4166dc7473ab8f508b387e6a9ed21b1",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "79de399",
+      "message": "feat: 공휴일을 매주 정부 특일 정보에서 받아 없는 날만 더한다",
+      "author": "junyoungjang976",
+      "date": "2026-12-22T02:43:19Z",
+      "url": "https://github.com/busungtk/busungtk-daily-report/commit/79de399c305422c4b9adcbc5b93202677df0f3ed",
+      "repo": "busungtk-daily-report"
+    },
+    {
+      "sha": "63ebcb1",
+      "message": "chore: 2027년 공휴일 24건(dispatch_holidays) — 넣기 완료, 기록용 SQL",
+      "author": "junyoungjang976",
+      "date": "2026-12-22T02:43:18Z",
+      "url": "https://github.com/busungtk/busungtk-daily-report/commit/63ebcb120a18d657c3255a7d13e9eef02bf5c3aa",
+      "repo": "busungtk-daily-report"
+    },
+    {
+      "sha": "821c099",
+      "message": "feat: 월간을 내리는 동안 지금 보는 달을 왼쪽 위에 붙여 둔다",
+      "author": "junyoungjang976",
+      "date": "2026-12-22T02:31:28Z",
+      "url": "https://github.com/busungtk/busungtk-daily-report/commit/821c0993c838101a0555b8c92ea3ab0c1aea67c0",
+      "repo": "busungtk-daily-report"
+    },
+    {
+      "sha": "9870cce",
+      "message": "fix: 월간 1일 칸에 「12월 1일」처럼 달과 날을 함께 적는다",
+      "author": "junyoungjang976",
+      "date": "2026-12-22T02:27:55Z",
+      "url": "https://github.com/busungtk/busungtk-daily-report/commit/9870ccedbadc05cc146881514b5294bb048d4393",
+      "repo": "busungtk-daily-report"
+    },
+    {
+      "sha": "63d3a64",
+      "message": "feat: 월간을 내리면 다음 달이 같은 표에 끊김 없이 이어지고, 위로는 넘어가지 않는다",
+      "author": "junyoungjang976",
+      "date": "2026-12-22T02:22:32Z",
+      "url": "https://github.com/busungtk/busungtk-daily-report/commit/63d3a6461d443aeda9c549a6846b1fcb7cdfe86f",
+      "repo": "busungtk-daily-report"
+    },
+    {
+      "sha": "7b057e5",
+      "message": "feat: 휠을 굴리면 멈추지 않고 바로 다음·지난 달(주)로 이어진다",
+      "author": "junyoungjang976",
+      "date": "2026-12-22T02:08:02Z",
+      "url": "https://github.com/busungtk/busungtk-daily-report/commit/7b057e500873d54d2933288df03b50de376c101c",
+      "repo": "busungtk-daily-report"
+    },
+    {
+      "sha": "8bd0ffb",
+      "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
+      "author": "junyoungjang976",
+      "date": "2026-12-21T09:31:25Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/8bd0ffbf34be4dc07206be0c6b975cd9f85064bc",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "05b3893",
+      "message": "업무 메모: 여러 줄로 적어도 메모 하나 (줄마다 따로 만들던 것 제거), 줄바꿈 그대로 표시",
+      "author": "junyoungjang976",
+      "date": "2026-12-21T06:50:34Z",
+      "url": "https://github.com/junyoungjang976/taskmanager-yj/commit/05b38931424bf136c9cd0993364546911fdc7e68",
+      "repo": "taskmanager-yj"
+    },
+    {
+      "sha": "d3a1762",
+      "message": "fix(quote): 아이폰에서 견적서 품목 순서를 끌어 바꾸기 + ▲▼ 한 칸 옮기기",
+      "author": "junyoungjang976",
+      "date": "2026-12-21T06:04:18Z",
+      "url": "https://github.com/busungtk/busungtk-asms/commit/d3a17624f015873a16f14bad2ad0b042ebc84118",
+      "repo": "busungtk-asms"
+    },
+    {
+      "sha": "d5725f5",
+      "message": "누끼: 가는 선, 색이 진한 선도 찾고, 옷감의 결은 선으로 보지 않는다",
+      "author": "Claude",
+      "date": "2026-12-21T03:23:32Z",
+      "url": "https://github.com/junyoungjang976/life-manager/commit/d5725f5cb1d5e06f566caba90bc733814a43a09a",
+      "repo": "life-manager"
+    },
     {
       "sha": "0249e5b",
       "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
@@ -2499,22 +2594,6 @@
       "repo": "busungtk-training"
     },
     {
-      "sha": "413b947",
-      "message": "feat(lab): 홈 새 시안 4판 — 섹션 제목을 고객 상태 → 우리 답 → 증거 순서로 다시 씀, 디자인 검수 10개 반영",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T04:15:25Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/413b9476da65f08d25a7b7b59c0cd9d57ca071d7",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "ed497c0",
-      "message": "feat(lab): 홈 새 시안 3판 — 한 가지 말(장비만 넣고 끝나는 회사가 아닙니다)로 다시 짬",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T04:04:36Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/ed497c044a4fd13512295653beb74fc9bfcdfd79",
-      "repo": "busungtk-landing"
-    },
-    {
       "sha": "08f1fb4",
       "message": "fix: A/S 부품 맞추기 — 끝난 일 판정 좁히기(괄호 나누기·권장·추가 점검·미설치·작동x) · 은행 못 읽으면 건수 안 냄",
       "author": "junyoungjang976",
@@ -2657,78 +2736,6 @@
       "date": "2026-12-09T02:02:11Z",
       "url": "https://github.com/busungtk/busungtk-training/commit/690728cc40d3bd1d33fbe33450da5354a5a3f8dd",
       "repo": "busungtk-training"
-    },
-    {
-      "sha": "a66e7a0",
-      "message": "chore: 사다리 그림 자동 시험 — 누름 자리 · 콜백 · 초점 · 겹침(가짜 DOM, 143개)",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T02:02:11Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/a66e7a096991ed3aee8e9550c5b3154af53de027",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "73b3aa0",
-      "message": "feat: 사다리 그림을 위 R · 아래 N 가로 전원선으로 — 빈칸 넣기 · 켜 보기 · 고장 찾기 · 직접 만들기",
-      "author": "junyoungjang976",
-      "date": "2026-12-09T02:02:11Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/73b3aa07eea130a03b480b2faf4a00826129a8d4",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "5650b6d",
-      "message": "docs: 설계 정본 18절 — 선 한 줄 지우기 · 단자 직접 놓기 · 가로 전원선과 잰 결과",
-      "author": "junyoungjang976",
-      "date": "2026-12-07T08:50:01Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/5650b6d6d2ea95c76c7952c8e890af5b5563dbda",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "3eb7736",
-      "message": "feat: 선 한 줄 고르기 · 지우기, 전원 단자를 부품처럼 직접 놓기",
-      "author": "junyoungjang976",
-      "date": "2026-12-07T08:50:00Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/3eb7736cd1c7924ae533348e61c59ba4d32a8d92",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "58d2ab8",
-      "message": "feat: 답 그림 전원선을 위 R · 아래 N 가로로, 워크인 제어 회로는 주회로 아래로",
-      "author": "junyoungjang976",
-      "date": "2026-12-07T08:50:00Z",
-      "url": "https://github.com/busungtk/busungtk-training/commit/58d2ab8cea6a3e5300b8bbe9af563677d8e3ffc5",
-      "repo": "busungtk-training"
-    },
-    {
-      "sha": "f9a1a3c",
-      "message": "fix: 흰 배경의 흰 옷 누끼에서 옷은 사라지고 프린트만 남던 것",
-      "author": "Claude",
-      "date": "2026-12-07T08:45:27Z",
-      "url": "https://github.com/junyoungjang976/life-manager/commit/f9a1a3c0ddf2807beac428a4c9c5a72fb7f09dbd",
-      "repo": "life-manager"
-    },
-    {
-      "sha": "9f19a5a",
-      "message": "Add a check mode to /api/claude and harden its text output",
-      "author": "Claude",
-      "date": "2026-12-07T05:42:37Z",
-      "url": "https://github.com/junyoungjang976/travel-manager/commit/9f19a5a5ddf29ace15d68fdb4998ef79af8fa609",
-      "repo": "travel-manager"
-    },
-    {
-      "sha": "bdb27db",
-      "message": "Redeploy to pick up the Claude read env vars",
-      "author": "Claude",
-      "date": "2026-12-07T05:27:24Z",
-      "url": "https://github.com/junyoungjang976/travel-manager/commit/bdb27db5859ce21a32f34f2dc65bbd3714755d56",
-      "repo": "travel-manager"
-    },
-    {
-      "sha": "9260636",
-      "message": "feat(threads-agent): 실행기 — run.mjs 명령, 예약 작업 실행기·등록 스크립트(등록은 아직 안 함), 쓰는 법",
-      "author": "junyoungjang976",
-      "date": "2026-12-06T06:33:43Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/9260636094e8f3e1c46cc22bb875244c1a220890",
-      "repo": "busungtk-marketing-v2"
     }
   ],
   "pull_requests": [
@@ -2819,17 +2826,6 @@
       "merged_at": "2026-09-30T03:43:38Z",
       "url": "https://github.com/busungtk/busungtk-training/pull/1",
       "repo": "busungtk-training"
-    },
-    {
-      "number": 1,
-      "title": "feat(onboarding): 신입사원 업무 체험 시뮬레이터",
-      "state": "open",
-      "author": "junyoungjang976",
-      "created_at": "2026-09-21T11:15:06Z",
-      "updated_at": "2026-09-22T08:11:49Z",
-      "merged_at": null,
-      "url": "https://github.com/busungtk/busungtk-asms/pull/1",
-      "repo": "busungtk-asms"
     }
   ],
   "issues": [
