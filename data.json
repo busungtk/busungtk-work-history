@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:35:08.374220Z",
+  "updated_at": "2026-12-26T03:32:04.184739Z",
   "repos": [
     "busungtk-work-rules",
     "busungtk-training",
@@ -63,9 +63,16 @@
     "total_commits": 1100,
     "total_prs": 8,
     "total_issues": 9,
-    "active_days": 73
+    "active_days": 74
   },
   "daily": {
+    "2026-12-26": {
+      "commits": 18,
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 0,
+      "issues_closed": 0
+    },
     "2026-12-25": {
       "commits": 1,
       "prs_opened": 0,
@@ -158,7 +165,7 @@
       "issues_closed": 0
     },
     "2026-12-11": {
-      "commits": 79,
+      "commits": 72,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -242,7 +249,7 @@
       "issues_closed": 0
     },
     "2026-11-27": {
-      "commits": 27,
+      "commits": 26,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -263,14 +270,14 @@
       "issues_closed": 0
     },
     "2026-11-24": {
-      "commits": 31,
+      "commits": 22,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
       "issues_closed": 0
     },
     "2026-11-23": {
-      "commits": 22,
+      "commits": 21,
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 0,
@@ -580,15 +587,15 @@
   },
   "overtime": {
     "total_commits": 1100,
-    "overtime_commits": 581,
-    "regular_commits": 519,
-    "overtime_rate": 52.8,
-    "weekend_commits": 206,
+    "overtime_commits": 598,
+    "regular_commits": 502,
+    "overtime_rate": 54.4,
+    "weekend_commits": 224,
     "late_night_commits": 349,
-    "total_hours": 642.0,
-    "regular_hours": 311.2,
-    "overtime_hours": 330.8,
-    "overtime_hour_rate": 51.5,
+    "total_hours": 639.7,
+    "regular_hours": 307.5,
+    "overtime_hours": 332.2,
+    "overtime_hour_rate": 51.9,
     "daily_hours": {
       "2026-09-24": {
         "regular_hours": 0,
@@ -864,11 +871,11 @@
         "commits": 21
       },
       "2026-11-24": {
-        "regular_hours": 9,
-        "overtime_hours": 1.2,
-        "total_hours": 10.2,
+        "regular_hours": 6.0,
+        "overtime_hours": 1.1,
+        "total_hours": 7.1,
         "is_weekend": false,
-        "commits": 32
+        "commits": 22
       },
       "2026-11-25": {
         "regular_hours": 3.1,
@@ -889,7 +896,7 @@
         "overtime_hours": 5.8,
         "total_hours": 12.6,
         "is_weekend": false,
-        "commits": 27
+        "commits": 26
       },
       "2026-11-28": {
         "regular_hours": 0,
@@ -969,11 +976,11 @@
         "commits": 2
       },
       "2026-12-11": {
-        "regular_hours": 5.8,
+        "regular_hours": 5.1,
         "overtime_hours": 5.9,
-        "total_hours": 11.7,
+        "total_hours": 11.0,
         "is_weekend": false,
-        "commits": 60
+        "commits": 53
       },
       "2026-12-12": {
         "regular_hours": 0,
@@ -1072,6 +1079,13 @@
         "total_hours": 0.5,
         "is_weekend": false,
         "commits": 1
+      },
+      "2026-12-26": {
+        "regular_hours": 0,
+        "overtime_hours": 1.5,
+        "total_hours": 1.5,
+        "is_weekend": true,
+        "commits": 18
       }
     },
     "overtime_by_date": {
@@ -1108,7 +1122,7 @@
       "2026-11-21": 20.3,
       "2026-11-22": 19.9,
       "2026-11-23": 2.9,
-      "2026-11-24": 1.2,
+      "2026-11-24": 1.1,
       "2026-11-25": 2.0,
       "2026-11-26": 0.1,
       "2026-11-27": 5.8,
@@ -1134,7 +1148,8 @@
       "2026-12-22": 0.5,
       "2026-12-23": 3.3,
       "2026-12-24": 4.7,
-      "2026-12-25": 0.5
+      "2026-12-25": 0.5,
+      "2026-12-26": 1.5
     },
     "overtime_by_hour": [
       68,
@@ -1145,10 +1160,10 @@
       1,
       0,
       1,
-      12,
-      4,
-      6,
-      7,
+      11,
+      9,
+      17,
+      9,
       10,
       11,
       3,
@@ -1168,6 +1183,150 @@
     }
   },
   "commits": [
+    {
+      "sha": "086f2a8",
+      "message": "fix: 자료실에서 없어진 도구 안내를 업종별 배치도로 바꾸기",
+      "author": "장준영",
+      "date": "2026-12-26T02:02:57Z",
+      "url": "https://github.com/busungtk/busungtk-kitchen-consulting/commit/086f2a886918ccda65dbd8d5f52feff1bd5aaceb",
+      "repo": "busungtk-kitchen-consulting"
+    },
+    {
+      "sha": "da17df8",
+      "message": "fix: 문의 화면에서 겹쳐 보이던 안내 한 줄 감추기",
+      "author": "장준영",
+      "date": "2026-12-26T02:01:00Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/da17df86918e1dafab1a8a5388ac1c85ab4f4180",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "e8209b7",
+      "message": "chore: 고친 화면의 수정 날짜를 검색용 주소 목록에 반영",
+      "author": "장준영",
+      "date": "2026-12-26T01:59:03Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/e8209b72befbcd9d2bb8e83c202d70b865fac27c",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "306d70b",
+      "message": "fix: A/S 사례와 문의 화면에 고칠 수 있는 주방 범위 안내",
+      "author": "장준영",
+      "date": "2026-12-26T01:58:34Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/306d70bea28c2614180d8ae63f3037f155225e73",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "9e42a31",
+      "message": "fix: 테마파크 카페 납품 사례의 내부 매장 이름을 빼고 옛 주소 이어 주기",
+      "author": "장준영",
+      "date": "2026-12-26T01:58:33Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/9e42a31ac1aadfdc9a18f75cfdabf438c694cee1",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "d9bafcc",
+      "message": "fix: 담당자가 바뀌어도 기록으로 이어진다는 문장으로 바로잡기",
+      "author": "장준영",
+      "date": "2026-12-26T01:58:33Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/d9bafccd824f4a5404db03a1a6dc4f106f2dd3b5",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "3ec45aa",
+      "message": "fix: 견적서 빠진 공사 찾기 화면의 이름을 하나로 맞추고 우리 주황으로",
+      "author": "장준영",
+      "date": "2026-12-26T01:58:32Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/3ec45aaf60eba9d2a10783f1a31caa58b61fe014",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "57be709",
+      "message": "fix: 접수 끝 화면에서 안 보이던 전화번호를 보이게",
+      "author": "장준영",
+      "date": "2026-12-26T01:58:32Z",
+      "url": "https://github.com/busungtk/busungtk-landing/commit/57be7099d05ba08a27e4dc04f376862535a3dc71",
+      "repo": "busungtk-landing"
+    },
+    {
+      "sha": "9109ad2",
+      "message": "docs: 네이버 광고그룹 검토와 에이전트 적용 설계 12-26",
+      "author": "장준영",
+      "date": "2026-12-26T01:55:45Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/9109ad21bd72f981840c023a5390d497a7028029",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "4c64459",
+      "message": "docs: 네이버 문구 전체 검토와 메시지 전략 기획 12-25",
+      "author": "장준영",
+      "date": "2026-12-26T01:55:44Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/4c644592e3d01542bed5a62972015ed33aed1f41",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "6c0a6d4",
+      "message": "Merge branch 'feat/naver-hook-types'",
+      "author": "장준영",
+      "date": "2026-12-26T01:44:51Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/6c0a6d4bced64e321e81a3661283d6a8f96dc936",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "ea99841",
+      "message": "feat: 네이버 01 그룹 후킹 문구를 둘씩 같이 돌리게 설정",
+      "author": "장준영",
+      "date": "2026-12-26T01:44:37Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/ea9984143afd3d499430b1487f8649d2c3d82d1c",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "007545f",
+      "message": "feat: 네이버 소재 에이전트가 후킹 문구를 둘씩 같이 돌릴 수 있게",
+      "author": "장준영",
+      "date": "2026-12-26T01:44:37Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/007545f15fccd113cf5d0e7f7fbf3a28e675500a",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "87d7c0e",
+      "message": "docs: 네이버 입찰가 올리기 전 값 기록 12-26",
+      "author": "장준영",
+      "date": "2026-12-26T00:31:17Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/87d7c0e3781a8bcfc35375c1377a986d149d358b",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "45ccea1",
+      "message": "docs: 네이버 입찰가 · 검색어 변경 기록 12-26",
+      "author": "장준영",
+      "date": "2026-12-26T00:30:30Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/45ccea1b584b405843f646a779913fdb9fc11fee",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "2dce074",
+      "message": "feat: 네이버 소재 에이전트가 후킹 자리를 배정하고 견주게",
+      "author": "장준영",
+      "date": "2026-12-26T00:30:30Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/2dce074c795fc278cdf6179012c9a1a1a09bbe30",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "2a63efd",
+      "message": "feat: 네이버 입찰가를 1~2위 안으로 지키는 단계 추가",
+      "author": "장준영",
+      "date": "2026-12-26T00:30:30Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/2a63efda71e585800a719e3c8e34b04097314833",
+      "repo": "busungtk-marketing-v2"
+    },
+    {
+      "sha": "793e46a",
+      "message": "feat: 네이버 문구 설정에 후킹 유형 스무 가지와 세트 심사 기준",
+      "author": "장준영",
+      "date": "2026-12-26T00:30:29Z",
+      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/793e46a81bd61420b4343992bf99be1c13708d32",
+      "repo": "busungtk-marketing-v2"
+    },
     {
       "sha": "4b1206c",
       "message": "feat: 홈페이지 사례 2건 자동 발행 — 채널톡 완료보고",
@@ -2623,150 +2782,6 @@
       "date": "2026-12-11T14:09:56Z",
       "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/676f9c7e244f8937b7662dcdefe29c48248a5c3f",
       "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "e714db7",
-      "message": "docs(ig-auto): 하루 1건 정리에 2차(소재 중복·설정 깨짐·빈 줄) 결과 추가",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T14:05:37Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/e714db74034a9a12c29ecdc550b31daee786c214",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "4ea203b",
-      "message": "fix(ig-auto): 사례 글 캡션에서 고정 문구 위는 빈 줄 — gate 탈락 사유 + 글쓴이 프롬프트",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:58:31Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/4ea203beab0274c4f84b5d0220044291f28d082e",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "71237a5",
-      "message": "fix: 제안서 16판 네 종의 어색한 말을 홈페이지와 같은 입말로 — 되풀이 구호 꼴(「저희가 그 부서입니다」「바닥을 다시 엽니다」「저희 일입니다」「일정, 설득, 거래 관계.」)",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:58:02Z",
-      "url": "https://github.com/busungtk/busungtk-sales-pipeline/commit/71237a5beda66b004d1915c49f9791e79ff228a5",
-      "repo": "busungtk-sales-pipeline"
-    },
-    {
-      "sha": "2475598",
-      "message": "fix(ig-auto): daily.json 이 깨지면 하루 3건으로 돌지 않고 고르기가 던진다 (파일 없음·per_day 3 은 옛 동작)",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:57:42Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/2475598d34d379672b73316e2c21df11a4cacf47",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "1ee282b",
-      "message": "fix: 제안서 받기 화면의 목차 글과 내려받는 파일을 12월 11일 손질판에 맞춤 — 건축 인테리어 표지 「일정, 설득, 거래 관계.」를 「주방 설계와 시공, 건축주 설명까지 저",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:57:22Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/1ee282b5703f14534ffca1ba2022fc6a08978a67",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "9d16ed7",
-      "message": "feat(ig-auto): 같은 소재 2주 금지 — 장비 낱말 사전·최근 14일 key(PC 기록+실계정 글)로 사례·정보 후보 거르기",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:56:39Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/9d16ed7b88e82bcc179bf63ea0436cb0e4d75441",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "b5b05e0",
-      "message": "feat(ig-auto): 사례 글 끝 DM 고정 문구 — 사례만 허용, 정보 글 금지 유지",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:46:03Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/b5b05e0e23569ccfba1a06c070224b4587e17eff",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "c5c91a2",
-      "message": "feat(ig-auto): 하루 1건 사흘 주기 (daily.json)",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:39:27Z",
-      "url": "https://github.com/busungtk/busungtk-marketing-v2/commit/c5c91a2975c591209eb60d98b7562441f7159334",
-      "repo": "busungtk-marketing-v2"
-    },
-    {
-      "sha": "c069939",
-      "message": "fix: 남은 어색한 말을 입말로 — 팀 인터뷰 세 장과 도구 페이지 끝 칸 「담당 매니저 1명이 배정됩니다 … 같은 기록을 보고 받습니다」를 팀 페이지와 같은 「매니저 한 명이 ",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:11:03Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/c069939a6be9200ed6db77389c2e8d36c1682dc9",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "7bf4641",
-      "message": "feat(lab): 검토본 두 장을 운영과 같은 문장으로 맞춤 — 「중간에 담당이 바뀌지 않습니다」를 「단계가 넘어가도 다시 설명하지 않으셔도 됩니다」로, 끝 칸 「알려주시면」 되",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:01:08Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/7bf4641a0c2eda05179e1235124c202ac95dd4ca",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "987146a",
-      "message": "fix: 상황별 다섯 장의 어색한 말을 입말로 — 첫 화면 「그건 저희 일입니다.」를 「…하는 일은 저희가 맡습니다.」로, 「여쭤보세요」를 「물어보세요」로, 낱말만 늘어놓은 끝 칸",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:01:07Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/987146ab983c3d457dc41e9b55b3fba673f627c6",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "4ed0580",
-      "message": "fix: 홈과 하위 여섯 장의 어색한 말을 입말로 — 첫 화면 「…하는 일. 그건 저희 일입니다.」 두 줄을 「…하는 일은 저희가 맡습니다.」 한 문장으로(홈은 「설비는 저희가 맡",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T13:01:07Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/4ed0580f47480ec3a7e437d15bb2bad6f7cb7db9",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "3cb8c6b",
-      "message": "feat(lab): 상황별 검토본 다섯 장을 독립 검수 지적대로 더 고침 — 낱말만 늘어놓고 마침표 찍은 세 줄을 문장으로, 위탁급식 첫 제목 「설명이 되게」를 「설명할 수 있게」",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T12:40:18Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/3cb8c6b99e24578bbdafb6aa24e930a8bacb3a64",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "b266cdc",
-      "message": "feat(lab): 상황별 검토본 다섯 장의 어색한 말 스물한 줄을 고침 — 성공 칸 제목의 「…하던 담당자에서 …하는 담당자로」 되풀이 꼴을 「…하지 않고 …하실 수 있습니다」 ",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T12:34:36Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/b266cdc2e8021e287bb8d66416c20aaba26611bb",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "4dcc1b0",
-      "message": "feat(lab): 상황별 검토본 세 장을 독립 검수 지적대로 고침 — 위탁급식 첫 화면의 「보고」 두 번을 「설비를 챙기고, 발주처에 보고할 기록을」로, 프랜차이즈 아랫줄 「같은",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T12:11:58Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/4dcc1b05685541ab2078cbfb9d722048868aa7ff",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "372b615",
-      "message": "feat(lab): 상황별 검토본 다섯 장 첫 화면의 「…하는 일. 그건 저희 일입니다.」 두 줄을 한 문장 입말로 — 「…하는 일은 저희가 맡습니다.」 꼴로 바꾸고, 저희가 하지",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T12:09:13Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/372b615d3d06323787dd745c1e56ac9a21ff5269",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "67dacad",
-      "message": "feat(lab): 상황별 검토본 나머지 세 장의 안내자 칸을 고침 — 기업 총무팀 장은 직원 한 명의 인용 대신 「주방 담당자 혼자 일하지 않게 합니다」와 팀 얼굴 넷으로, 건축",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T12:03:09Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/67dacad628664c6d44fb6137df3b2c4543428185",
-      "repo": "busungtk-landing"
-    },
-    {
-      "sha": "908e8a3",
-      "message": "feat(lab): 상황별 검토본 두 장의 안내자 칸을 한 사람이 아니라 팀과 기록으로 — 위탁급식 장은 직원 한 명의 경력 인용을 빼고 「한 사람의 기억에 맡기지 않습니다. 본 ",
-      "author": "junyoungjang976",
-      "date": "2026-12-11T11:51:55Z",
-      "url": "https://github.com/busungtk/busungtk-landing/commit/908e8a35049ebcb3545130704654dfc5b6c6b2db",
-      "repo": "busungtk-landing"
     }
   ],
   "pull_requests": [
